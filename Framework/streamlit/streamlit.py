@@ -25,6 +25,13 @@ st.markdown("""
     justify-content: center;
     width: 100%;
 }
+.st-key-metric_exo [data-testid="stMetricValue"],
+.st-key-metric_exo [data-testid="stMetricValue"] > div {
+    font-size: 24px;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+}
 </style>
 """, unsafe_allow_html=True)
 
@@ -44,22 +51,33 @@ if data :
             column_order=None, column_config=None, key=None, on_select="rerun", selection_mode="multi-row",
             selection_default=None, row_height=None, placeholder=None, lazy=None)
 
-    max_exercise = df['Exercice'].value_counts().idxmax()
-    max_exercice_count = df['Exercice'].value_counts().max()
+    nb_weeks = df['Semaine'].nunique()
+    nb_seance = df['Séance'].count()
+    nb_seance_week = df.groupby(['Semaine', 'Séance'])['Séance'].unique().count() / df['Semaine'].nunique()
+    most_exercise = df['Exercice'].value_counts().idxmax()
+    least_exercise = df['Exercice'].value_counts().idxmin()
+    #max_exercice_count = df['Exercice'].value_counts().max()
 
     col1, col2, col3 = st.columns(3)
 
 with st.container(key="metric_exo"):
-    
-    col1, col2, col3 = st.columns(3)
-    
-    with col1:
 
-        st.markdown('### :green[**Most Common Exercise**]', width='auto', text_alignment="center")
-        st.metric('Most Common Exercise', max_exercise, icon='📈',
-                label_visibility="collapsed", border=True, width="stretch", height="content")
-        
-    with col2:
-        st.markdown('### :green[**Number of series**]', width='auto', text_alignment="center")
-        st.metric('Number of series', max_exercice_count, icon=' 📈 ',
-                  label_visibility="collapsed", border=True, width="stretch", height="content")
+    col1, col2, col3, col4, col5 = st.columns(5) 
+
+    metric_dict = {
+        "Number of Weeks": nb_weeks,
+        "Number of Sessions": nb_seance,
+        "Number of Sessions per Week": nb_seance_week,
+        ":green[Most Common Exercise]": most_exercise,
+        ":red[Least Common Exercise]": least_exercise
+    }
+
+    cols = [col1, col2, col3, col4, col5]
+
+    for col, (label, value) in zip(cols, metric_dict.items()):
+
+        with col :
+
+            st.markdown('###### **' + label + '**', width='auto', text_alignment="center")
+            st.metric(label, value, icon='',
+            label_visibility="collapsed", border=True, width="stretch", height="content")
