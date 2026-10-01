@@ -35,8 +35,19 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# data cleaning
-data = st.text_input("Enter your workout data (EXCEL format):")
+#Data input section
+
+data_options = ['Maiyar Dataset', 'Other Dataset']
+data_radio = st.radio('Whose dataset is it?', data_options, horizontal=True,
+                      key="data_radio")
+
+if data_radio == 'Maiyar Dataset':
+    data = r"C:\Users\maiya\projets\Muscu\data\Recomp_stats.xlsx"
+
+else :
+    data = st.text_input("Enter your workout data (EXCEL format):") 
+
+data = data.strip().strip('\u202a\u202b\u202c\u200e\u200f').strip('"\'') 
 
 if data :
 
