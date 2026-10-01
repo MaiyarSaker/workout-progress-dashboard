@@ -7,6 +7,7 @@ st.set_page_config(page_title='Workout Program Vizualisation', page_icon=' 💪 
 st.title('Insights', anchor=None, help=None, icon=' 📈 ', width="stretch",
          text_alignment="left", wrap=True)
 
+# Data input section
 data = st.session_state.get('data')
 if not data :
     st.warning("Please provide a dataset in the Home Page to visualize insights.")
@@ -14,8 +15,8 @@ if not data :
 else :
     df = load_data(data)
 
-# Exercice choice 
-st.selectbox('Select Exercise', options, index=0, format_func=special_internal_function, key=None, help=None,
-             on_change="rerun", args=None, kwargs=None, *, placeholder=None, disabled=False,
-             label_visibility="visible", accept_new_options=False, filter_mode="fuzzy", width="stretch",
-             bind=None, persist_state=None)
+    # Exercice choice 
+    exercices = df['Exercice'].unique()
+    st.selectbox('Select Exercise', exercices, key='exercice_selection', on_change="rerun", disabled=False,width="stretch")
+
+    

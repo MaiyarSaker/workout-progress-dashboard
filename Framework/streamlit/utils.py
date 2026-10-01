@@ -35,3 +35,9 @@ def compute_global_metrics(df):
 
     return nb_weeks, nb_seance, nb_seance_week, most_exercise, least_exercise
 
+@st.cache_data
+def plot_exercice_frequency(df):
+    """ Plot the frequency of each exercice in the dataset """
+    fig = px.bar(df, x='Exercice', title = '<b>Exercice frequency</b>')
+    fig.update_layout(title_x=0.5, xaxis_title="<b>Exercice</b>", yaxis_title="<b>Frequency</b>")
+    return fig

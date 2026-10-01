@@ -62,8 +62,6 @@ if data :
 
     nb_weeks, nb_seance, nb_seance_week, most_exercice, least_exercice = compute_global_metrics(df)
 
-    col1, col2, col3 = st.columns(3)
-
     with st.container(key="metric_exo"):
 
         col1, col2, col3, col4, col5 = st.columns(5) 
@@ -85,3 +83,9 @@ if data :
                 st.markdown('###### **' + label + '**', width='auto', text_alignment="center")
                 st.metric(label, value, icon='',
                 label_visibility="collapsed", border=True, width="stretch", height="content")
+
+    with st.container(key="graph_exo"):
+
+        
+        fig = plot_exercice_frequency(df)
+        st.plotly_chart(fig, width='stretch')
