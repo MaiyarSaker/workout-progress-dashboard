@@ -1,0 +1,136 @@
+import pandas as pd
+import streamlit as st
+import matplotlib.pyplot as plt
+import plotly.express as px
+import numpy as np
+from statistics import mean
+
+@st.cache_data
+def load_data(file_path):
+    """
+    Load data from an Excel file.
+
+    Creates the e1RM variable.
+
+    Args:
+        file_path (str): The path to the Excel file.
+        """
+    try :
+        df = pd.read_excel(file_path).dropna(subset=['Exercice'])
+        df = df.apply(lambda col: col.str.strip() if pd.api.types.is_string_dtype(col) else col)
+
+        df['e1RM'] = np.where(df['Exercice'].isin(['Dips lestées', 'Tractions pronation lestées',
+                                                   'Tractions suppination lestées','Dips', 'Tractions']),
+                                                    ((85 + df['Charge'])*(1+(df['Rep']+df['RIR'])/30)),
+                                                    df['Charge']*(1+(df['Rep']+df['RIR'])/30))
+        return df
+    
+    except Exception as e:
+        st.error(f"Error loading data from {file_path}: {e}. Make sure the file exists and is in the correct format.")
+        return pd.DataFrame()
+
+@st.cache_data
+def compute_global_metrics(df):
+    """ Compute global metrics over the dataset :
+     - number of weeks in the Program
+     - number of seances
+     - number of seance per week
+     - Most reccurent exercice
+     - Least recurrent exercice """
+    
+    nb_weeks = df['Semaine'].nunique()
+    nb_seance = df['Séance'].count()
+    nb_seance_week = df.groupby(['Semaine', 'Séance'])['Séance'].unique().count() / df['Semaine'].nunique()
+    most_exercise = df['Exercice'].value_counts().idxmax()
+    least_exercise = df['Exercice'].value_counts().idxmin()
+
+    return nb_weeks, nb_seance, nb_seance_week, most_exercise, least_exercise
+
+@st.cache_data
+def plot_exercice_frequency(df):
+    """ Plot the frequency of each exercice in the dataset """
+    fig = px.bar(df, y=df['Exercice'].sort_values(ascending=False), title = '<b>Exercice frequency</b>')
+    fig.update_layout(title_font_size=30, yaxis_title="<b>Exercice</b>", xaxis_title="<b>Frequency</b>",
+                      xaxis_title_font_size=20, yaxis_title_font_size=20, title_x=0.4, yaxis={'categoryorder': 'total ascending'})
+    return fig
+
+@st.cache_data
+def plot_global_weight_evolution(df) :
+    weight_df = df.copy()
+    muscle_list = weight_df['Muscle'].unique()
+    weight_values = {}
+
+    list_shoulders = []
+    list_back = []
+    list_chest = []
+    list_biceps = []
+    list_triceps = []
+    list_legs = []
+
+    for muscle in muscle_list :
+        if 'épaules' in muscle or 'Epaules' in muscle :
+            list_shoulders.append(muscle)
+
+        if 'Pecs' in muscle :
+            list_chest.append(muscle)
+
+        if 'Dos' in muscle :
+            list_back.append(muscle)
+
+        if 'Biceps' in muscle :
+            list_biceps.append(muscle)
+
+        if 'Triceps' in muscle or 'triceps' in muscle:
+            list_triceps.append(muscle)
+
+        if 'Leg' in muscle :
+            list_legs.append(muscle)
+
+    weight_group_dict = {
+        'Shoulders': list_shoulders,
+        'Back': list_back,
+        'Chest': list_chest,
+        'Biceps': list_biceps,
+        'Triceps': list_triceps,
+        'Legs': list_legs,
+    }
+
+    shoulders_values = {}
+    back_values = {}
+    chest_values = {}
+    biceps_values = {}
+    triceps_values = {}
+    legs_values = {}
+
+    for list, final_list in zip(weight_group_dict.values(), [shoulders_values, back_values, chest_values, 
+                                                      biceps_values, triceps_values, legs_values]) :
+
+        for muscle in list :
+
+            for exercice in weight_df[weight_df['Muscle'] == muscle]['Exercice'].unique() :
+
+                mask = (weight_df['Muscle'] == muscle) & (weight_df['Exercice'] == exercice)
+
+                e1RM_max = weight_df[mask].groupby('Semaine')['e1RM'].max()
+                x = e1RM_max.index
+                y = e1RM_max.values
+                coefs = np.polyfit(x,y,1)
+                y_pred = np.polyval(coefs,x)
+                evolution = 100*(y_pred[-1] - y_pred[0])/y_pred[0] #[0] = first value, [-1] = last value
+                final_list[exercice] = evolution
+
+    shoulders_evo = mean(shoulders_values.values())
+    back_evo = mean(back_values.values())
+    chest_evo = mean(chest_values.values())
+    biceps_evo = mean(biceps_values.values())
+    triceps_evo = mean(triceps_values.values())
+    legs_evo = mean(legs_values.values())
+
+    fig = px.bar(x=['Shoulders', 'Back', 'Chest', 'Biceps', 'Triceps', 'Legs'], 
+                 y = [shoulders_evo, back_evo, chest_evo, biceps_evo, triceps_evo, legs_evo],
+                 title='<b>Global Weight Evolution</b>')
+    fig.update_layout(title_font_size=30, xaxis_title="<b>Muscle Groups</b>", yaxis_title="<b>Weight Evolution (%)</b>",
+                      xaxis_title_font_size=20, yaxis_title_font_size=20, title_x=0.4, xaxis={'categoryorder': 'total ascending'})
+    return fig
+
+
