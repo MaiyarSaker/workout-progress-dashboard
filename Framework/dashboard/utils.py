@@ -128,9 +128,17 @@ def plot_global_weight_evolution(df) :
 
     fig = px.bar(x=['Shoulders', 'Back', 'Chest', 'Biceps', 'Triceps', 'Legs'], 
                  y = [shoulders_evo, back_evo, chest_evo, biceps_evo, triceps_evo, legs_evo],
-                 title='<b>Global Weight Evolution</b>')
+                 title='<b>Global Weight Evolution</b>', text_auto=True)
+    
     fig.update_layout(title_font_size=30, xaxis_title="<b>Muscle Groups</b>", yaxis_title="<b>Weight Evolution (%)</b>",
                       xaxis_title_font_size=20, yaxis_title_font_size=20, title_x=0.4, xaxis={'categoryorder': 'total ascending'})
+    fig.update_traces(
+    textposition="auto",      # "inside", "outside", "auto" ou "none"
+    texttemplate="<b>%{y:.1f}%</b>",         # ex. "%{y} reps" ou "%{y:.1f} kg"
+    insidetextfont=dict(color="white", size=20),
+    insidetextanchor="middle"
+    )
+    
     return fig
 
 
