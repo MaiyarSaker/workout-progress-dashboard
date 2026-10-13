@@ -84,14 +84,19 @@ if data :
                 st.metric(label, value, icon='',
                 label_visibility="collapsed", border=True, width="stretch", height="content")
 
-    with st.container(key="graph_exo"):
+    with st.container(key="session_weight_exo"):
+        col1, col2 = st.columns(2)
+        with col1 :
+            fig = plot_session_frequency(df)
+            st.plotly_chart(fig)
 
+        with col2 :
+            fig = plot_global_weight_evolution(df)
+            st.plotly_chart(fig)
+
+    with st.container(key="exercice_frequency_exo"):
         
         fig = plot_exercice_frequency(df)
         st.plotly_chart(fig, height = 750)
 
-    with st.container(key="weight_volume_exo"):
-
-        fig = plot_global_weight_evolution(df)
-        st.plotly_chart(fig)
 

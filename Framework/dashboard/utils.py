@@ -40,11 +40,22 @@ def compute_global_metrics(df):
     
     nb_weeks = df['Semaine'].nunique()
     nb_seance = df['Séance'].count()
-    nb_seance_week = df.groupby(['Semaine', 'Séance'])['Séance'].unique().count() / df['Semaine'].nunique()
+    nb_seance_week = round(df.groupby(['Semaine', 'Séance'])['Séance'].unique().count() / df['Semaine'].nunique(), 1)
     most_exercise = df['Exercice'].value_counts().idxmax()
     least_exercise = df['Exercice'].value_counts().idxmin()
 
     return nb_weeks, nb_seance, nb_seance_week, most_exercise, least_exercise
+
+@st.cache_data
+def plot_session_frequency(df):
+    weekly = df.drop_duplicates(['Semaine','Séance']).groupby('Semaine')['Séance'].count().reset_index()
+    fig = px.bar(weekly, x = weekly['Semaine'], y = weekly['Séance'],
+                 title='<b>Number of sessions per week</b>', text_auto=True, color_continuous_scale='Viridis')
+    
+    fig.update_layout(title_font_size=20, xaxis_title="<b>Week</b>", yaxis_title="<b>Number of sessions</b>",
+                      xaxis_title_font_size=15, yaxis_title_font_size=15, title_x=0.4)
+    
+    return fig
 
 @st.cache_data
 def plot_exercice_frequency(df):
@@ -130,8 +141,8 @@ def plot_global_weight_evolution(df) :
                  y = [shoulders_evo, back_evo, chest_evo, biceps_evo, triceps_evo, legs_evo],
                  title='<b>Global Weight Evolution</b>', text_auto=True)
     
-    fig.update_layout(title_font_size=30, xaxis_title="<b>Muscle Groups</b>", yaxis_title="<b>Weight Evolution (%)</b>",
-                      xaxis_title_font_size=20, yaxis_title_font_size=20, title_x=0.4, xaxis={'categoryorder': 'total ascending'})
+    fig.update_layout(title_font_size=30, xaxis_title="<b>Muscle Group</b>", yaxis_title="<b>Weight Evolution (%)</b>",
+                      xaxis_title_font_size=20, yaxis_title_font_size=20, title_x=0.4, xaxis={'categoryorder': 'total descending'})
     fig.update_traces(
     textposition="auto",      # "inside", "outside", "auto" ou "none"
     texttemplate="<b>%{y:.1f}%</b>",         # ex. "%{y} reps" ou "%{y:.1f} kg"
