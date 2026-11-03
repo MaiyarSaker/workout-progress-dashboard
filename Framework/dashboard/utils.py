@@ -5,6 +5,7 @@ import plotly.express as px
 import numpy as np
 from statistics import mean
 
+
 @st.cache_data
 def load_data(file_path):
     """
@@ -151,5 +152,4 @@ def plot_global_weight_evolution(df) :
     )
     
     return fig
-
 
