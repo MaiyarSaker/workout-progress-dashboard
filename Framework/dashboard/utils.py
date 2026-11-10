@@ -1,9 +1,11 @@
+from pathlib import Path
 import pandas as pd
 import streamlit as st
 import matplotlib.pyplot as plt
 import plotly.express as px
 import numpy as np
 from statistics import mean
+from PIL import Image
 
 
 @st.cache_data
