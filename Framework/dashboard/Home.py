@@ -91,7 +91,7 @@ if data :
             st.plotly_chart(fig)
 
         with col2 :
-            fig = plot_global_weight_evolution(df)
+            fig = global_weight_evolution(df, plot=True)
             st.plotly_chart(fig)
 
     with st.container(key="exercice_frequency_exo"):

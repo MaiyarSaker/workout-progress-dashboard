@@ -55,8 +55,8 @@ def plot_session_frequency(df):
     fig = px.bar(weekly, x = weekly['Semaine'], y = weekly['Séance'],
                  title='<b>Number of sessions per week</b>', text_auto=True, color_continuous_scale='Viridis')
     
-    fig.update_layout(title_font_size=20, xaxis_title="<b>Week</b>", yaxis_title="<b>Number of sessions</b>",
-                      xaxis_title_font_size=15, yaxis_title_font_size=15, title_x=0.4)
+    fig.update_layout(title_font_size=30, xaxis_title="<b>Week</b>", yaxis_title="<b>Number of sessions</b>",
+                      xaxis_title_font_size=20, yaxis_title_font_size=20, title_x=0.4)
     
     return fig
 
@@ -69,7 +69,8 @@ def plot_exercice_frequency(df):
     return fig
 
 @st.cache_data
-def plot_global_weight_evolution(df) :
+def global_weight_evolution(df, shoulders : bool=False, back : bool=False, chest : bool=False,
+                            biceps : bool=False,triceps : bool=False, legs : bool=False, plot : bool=False) :
     weight_df = df.copy()
     muscle_list = weight_df['Muscle'].unique()
     weight_values = {}
@@ -140,18 +141,37 @@ def plot_global_weight_evolution(df) :
     triceps_evo = mean(triceps_values.values())
     legs_evo = mean(legs_values.values())
 
-    fig = px.bar(x=['Shoulders', 'Back', 'Chest', 'Biceps', 'Triceps', 'Legs'], 
-                 y = [shoulders_evo, back_evo, chest_evo, biceps_evo, triceps_evo, legs_evo],
-                 title='<b>Global Weight Evolution</b>', text_auto=True)
-    
-    fig.update_layout(title_font_size=30, xaxis_title="<b>Muscle Group</b>", yaxis_title="<b>Weight Evolution (%)</b>",
-                      xaxis_title_font_size=20, yaxis_title_font_size=20, title_x=0.4, xaxis={'categoryorder': 'total descending'})
-    fig.update_traces(
-    textposition="auto",      # "inside", "outside", "auto" ou "none"
-    texttemplate="<b>%{y:.1f}%</b>",         # ex. "%{y} reps" ou "%{y:.1f} kg"
-    insidetextfont=dict(color="white", size=20),
-    insidetextanchor="middle"
-    )
-    
-    return fig
+    if plot == True :
+        fig = px.bar(x=['Shoulders', 'Back', 'Chest', 'Biceps', 'Triceps', 'Legs'], 
+                    y = [shoulders_evo, back_evo, chest_evo, biceps_evo, triceps_evo, legs_evo],
+                    title='<b>Global Weight Evolution</b>', text_auto=True)
+        
+        fig.update_layout(title_font_size=30, xaxis_title="<b>Muscle Group</b>", yaxis_title="<b>Weight Evolution (%)</b>",
+                        xaxis_title_font_size=20, yaxis_title_font_size=20, title_x=0.4, xaxis={'categoryorder': 'total descending'})
+        fig.update_traces(
+        textposition="auto",      # "inside", "outside", "auto" ou "none"
+        texttemplate="<b>%{y:.1f}%</b>",         # ex. "%{y} reps" ou "%{y:.1f} kg"
+        insidetextfont=dict(color="white", size=20),
+        insidetextanchor="middle"
+        )
+        
+        return fig
+
+    elif shoulders == True : 
+        return shoulders_evo, shoulders_values
+
+    elif back == True : 
+        return back_evo, back_values
+
+    elif chest == True :
+        return chest_evo, chest_values
+
+    elif biceps == True :
+        return biceps_evo, biceps_values
+
+    elif triceps == True :
+        return triceps_evo, triceps_values
+
+    elif legs == True :
+        return legs_evo, legs_values
 

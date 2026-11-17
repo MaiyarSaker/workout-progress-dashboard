@@ -31,7 +31,7 @@ pages = {
     "": [home],
     "Shoulders": [
         st.Page("shoulders.py", title="Global insight", icon=":material/insights:"),
-        st.Page("shoulders_selection.py", title="Specific exercice", icon=":material/fitness_center:"),
+         st.Page("shoulders_selection.py", title="Specific exercice", icon=":material/fitness_center:"),
     ],
     "Back": [
         st.Page("back.py", title="Global insight"),
