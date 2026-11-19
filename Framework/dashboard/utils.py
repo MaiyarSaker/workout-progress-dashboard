@@ -7,6 +7,42 @@ import numpy as np
 from statistics import mean
 from PIL import Image
 
+@st.cache_data
+def inject_metric_css(*keys):
+    sel = lambda suffix: ",\n".join(f".st-key-{k} {suffix}" for k in keys)
+    st.markdown(f"""
+    <style>
+    {sel('[data-testid="stMetric"]')} {{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }}
+    {sel('[data-testid="stMetricValue"]')},
+    {sel('[data-testid="stMetricLabel"]')} {{
+        justify-content: center;
+        width: 100%;
+    }}
+    {sel('[data-testid="stMetricValue"] > div')} {{
+        font-size: 24px;
+        white-space: normal;
+        overflow: visible;
+        text-overflow: clip;
+    }}
+
+    {sel('h6')} {{
+        min-height: 2lh;      /* hauteur fixe de 2 lignes pour tous les titres */
+        padding: 0;
+        margin-bottom: 0.5rem;
+    }}
+
+    [class*="st-key-metric_pos"] [data-testid="stMetricValue"] > div {{ color: #2ecc71; }}
+    [class*="st-key-metric_neg"] [data-testid="stMetricValue"] > div {{ color: #e74c3c; }}
+    [class*="st-key-metric_zero"] [data-testid="stMetricValue"] > div {{ color: #ffffff; }}
+    
+    </style>
+    """, unsafe_allow_html=True)
 
 @st.cache_data
 def load_data(file_path):
@@ -134,12 +170,12 @@ def global_weight_evolution(df, shoulders : bool=False, back : bool=False, chest
                 evolution = 100*(y_pred[-1] - y_pred[0])/y_pred[0] #[0] = first value, [-1] = last value
                 final_list[exercice] = evolution
 
-    shoulders_evo = mean(shoulders_values.values())
-    back_evo = mean(back_values.values())
-    chest_evo = mean(chest_values.values())
-    biceps_evo = mean(biceps_values.values())
-    triceps_evo = mean(triceps_values.values())
-    legs_evo = mean(legs_values.values())
+    shoulders_evo = round(mean(shoulders_values.values()), 2)
+    back_evo = round(mean(back_values.values()),2)
+    chest_evo = round(mean(chest_values.values()),2)
+    biceps_evo = round(mean(biceps_values.values()),2)
+    triceps_evo = round(mean(triceps_values.values()),2)
+    legs_evo = round(mean(legs_values.values()),2)
 
     if plot == True :
         fig = px.bar(x=['Shoulders', 'Back', 'Chest', 'Biceps', 'Triceps', 'Legs'], 

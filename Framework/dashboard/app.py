@@ -27,6 +27,10 @@ st.html("""
 """)
 
 home = st.Page("Home.py", title="Home", icon=":material/home:")
+
+inject_metric_css("metric_exo", "shoulder_insight", "back_insight", "biceps_insight",
+                  "chest_insight", "triceps_insight", "legs_insight")
+
 pages = {
     "": [home],
     "Shoulders": [
