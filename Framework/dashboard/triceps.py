@@ -22,18 +22,18 @@ if not data :
 
 df = load_data(data)
 
-evo, values = global_weight_evolution(df, triceps=True)
-exercices = list(values)
+global_evo, evo_values, e1RM_values, weight_values = global_weight_evolution(df, shoulders=True)
+exercices = list(evo_values)
 
 with st.container(key="shoulder_insight"):
-    cols = st.columns(len(values) + 1, vertical_alignment="bottom")
+    cols = st.columns(len(evo_values) + 1, vertical_alignment="bottom")
 
     with cols[0] :
         st.markdown('###### **Global Weight Evolution**', width='stretch', text_alignment="center")
-        st.metric("", f"{round(evo,1)} %", icon='',
+        st.metric("", f"{round(global_evo,1)} %", icon='',
                   label_visibility="collapsed", border=True, width="stretch", height="content")
 
-    for col, (ex_name, ex_value) in zip(range(1,len(cols)), values.items()) :
+    for col, (ex_name, ex_value) in zip(range(1,len(cols)), evo_values.items()) :
         
         sign = ""
 
@@ -51,3 +51,10 @@ with st.container(key="shoulder_insight"):
                 st.markdown(f'###### {ex_name}', width='stretch', text_alignment="center")
                 st.metric("", f"{round(ex_value,1)} %", icon='',
                       label_visibility="collapsed", border=True, width="stretch", height="content")
+                
+#st.markdown("#### e1RM par semaine", text_alignment="center")
+st.subheader("Maximum e1RM per week", divider="gray", anchor=False)
+
+st.dataframe(data=e1RM_values, width="stretch", hide_index=None,
+        column_order=None, column_config=None, key=None, on_select="rerun", selection_mode="multi-row",
+        selection_default=None, row_height=None, placeholder=None, lazy=None)

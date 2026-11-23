@@ -4,8 +4,8 @@ from utils import *
 st.set_page_config(page_title='Workout Program Vizualisation', page_icon=' 💪 ', layout="wide",
                    initial_sidebar_state='expanded', menu_items=None)
 
-st.title('Workout Program Vizualisation', anchor=None, help=None, icon='💪', width="stretch",
-         text_alignment="left", wrap=True)
+st.title('Workout Program Vizualisation', anchor=None, help=None, width="stretch",
+         text_alignment="center", wrap=True)
 
 #set custom CSS for metrics
 st.markdown("""
@@ -49,7 +49,7 @@ st.session_state['data'] = data
 
 if data :
 
-    st.header("Your Workout Data :")
+    st.header("Your Workout Data :", divider = "grey")
 
     nb_rows = 10
     pixels_per_row = 37.5

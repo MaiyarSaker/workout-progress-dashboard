@@ -146,15 +146,42 @@ def global_weight_evolution(df, shoulders : bool=False, back : bool=False, chest
         'Legs': list_legs,
     }
 
-    shoulders_values = {}
-    back_values = {}
-    chest_values = {}
-    biceps_values = {}
-    triceps_values = {}
-    legs_values = {}
+    shoulders_ex_evo = {}
+    back_ex_evo = {}
+    chest_ex_evo = {}
+    biceps_ex_evo = {}
+    triceps_ex_evo = {}
+    legs_ex_evo = {}
 
-    for list, final_list in zip(weight_group_dict.values(), [shoulders_values, back_values, chest_values, 
-                                                      biceps_values, triceps_values, legs_values]) :
+    shoulders_weekly_e1RM = {}
+    back_weekly_e1RM = {}
+    chest_weekly_e1RM = {}
+    biceps_weekly_e1RM = {}
+    triceps_weekly_e1RM = {}
+    legs_weekly_e1RM = {}
+
+    shoulders_weekly_weight_max = {}
+    back_weekly_weight_max = {}
+    chest_weekly_weight_max = {}
+    biceps_weekly_weight_max = {}
+    triceps_weekly_weight_max = {}
+    legs_weekly_weight_max = {}
+
+    shoulders_weekly_volume = {}
+    back_weekly_volume = {}
+    chest_weekly_volume = {}
+    biceps_weekly_volume = {}
+    triceps_weekly_volume = {}
+    legs_weekly_volume = {}
+
+    for list, evo_list, e1RM_list, weight_list, volume_list in zip(weight_group_dict.values(), [shoulders_ex_evo, back_ex_evo, chest_ex_evo, 
+                                                      biceps_ex_evo, triceps_ex_evo, legs_ex_evo],
+                                                      [shoulders_weekly_e1RM, back_weekly_e1RM, chest_weekly_e1RM,
+                                                       biceps_weekly_e1RM, triceps_weekly_e1RM, legs_weekly_e1RM ],
+                                                       [shoulders_weekly_weight_max, back_weekly_weight_max, chest_weekly_weight_max, biceps_weekly_weight_max,
+                                                        triceps_weekly_weight_max, legs_weekly_weight_max],
+                                                       [shoulders_weekly_volume, back_weekly_volume, chest_weekly_volume, biceps_weekly_volume,
+                                                        triceps_weekly_volume, legs_weekly_volume]) :
 
         for muscle in list :
 
@@ -162,20 +189,28 @@ def global_weight_evolution(df, shoulders : bool=False, back : bool=False, chest
 
                 mask = (weight_df['Muscle'] == muscle) & (weight_df['Exercice'] == exercice)
 
-                e1RM_max = weight_df[mask].groupby('Semaine')['e1RM'].max()
-                x = e1RM_max.index
-                y = e1RM_max.values
+                e1RM_max_week = weight_df[mask].groupby('Semaine')['e1RM'].max()
+                weight_max_week = weight_df[mask].groupby('Semaine')['Charge'].max()
+                volume_week = weight_df[mask].groupby('Semaine')['Volume'].sum()
+
+                e1RM_list[exercice] = e1RM_max_week
+                weight_list[exercice] = weight_max_week
+                volume_list[exercice] = volume_week
+
+                x = e1RM_max_week.index
+                y = e1RM_max_week.values
                 coefs = np.polyfit(x,y,1)
                 y_pred = np.polyval(coefs,x)
                 evolution = 100*(y_pred[-1] - y_pred[0])/y_pred[0] #[0] = first value, [-1] = last value
-                final_list[exercice] = evolution
+                evo_list[exercice] = evolution
 
-    shoulders_evo = round(mean(shoulders_values.values()), 2)
-    back_evo = round(mean(back_values.values()),2)
-    chest_evo = round(mean(chest_values.values()),2)
-    biceps_evo = round(mean(biceps_values.values()),2)
-    triceps_evo = round(mean(triceps_values.values()),2)
-    legs_evo = round(mean(legs_values.values()),2)
+
+    shoulders_evo = round(mean(shoulders_ex_evo.values()), 2)
+    back_evo = round(mean(back_ex_evo.values()),2)
+    chest_evo = round(mean(chest_ex_evo.values()),2)
+    biceps_evo = round(mean(biceps_ex_evo.values()),2)
+    triceps_evo = round(mean(triceps_ex_evo.values()),2)
+    legs_evo = round(mean(legs_ex_evo.values()),2)
 
     if plot == True :
         fig = px.bar(x=['Shoulders', 'Back', 'Chest', 'Biceps', 'Triceps', 'Legs'], 
@@ -194,20 +229,41 @@ def global_weight_evolution(df, shoulders : bool=False, back : bool=False, chest
         return fig
 
     elif shoulders == True : 
-        return shoulders_evo, shoulders_values
+        return shoulders_evo, shoulders_ex_evo, shoulders_weekly_e1RM, shoulders_weekly_weight_max, shoulders_weekly_volume
 
     elif back == True : 
-        return back_evo, back_values
+        return back_evo, back_ex_evo, back_weekly_e1RM, back_weekly_weight_max, back_weekly_volume
 
     elif chest == True :
-        return chest_evo, chest_values
+        return chest_evo, chest_ex_evo, chest_weekly_e1RM, chest_weekly_weight_max, chest_weekly_volume
 
     elif biceps == True :
-        return biceps_evo, biceps_values
+        return biceps_evo, biceps_ex_evo, biceps_weekly_e1RM, biceps_weekly_weight_max, biceps_weekly_volume
 
     elif triceps == True :
-        return triceps_evo, triceps_values
+        return triceps_evo, triceps_ex_evo, triceps_weekly_e1RM, triceps_weekly_weight_max, triceps_weekly_volume
 
     elif legs == True :
-        return legs_evo, legs_values
+        return legs_evo, legs_ex_evo, legs_weekly_e1RM, legs_weekly_weight_max, legs_weekly_volume
 
+@st.cache_data
+def plot_specific_exercice(data, exercice, e1RM : bool=False, weight : bool=False, volume : bool=False) :
+    metric = ''
+    if e1RM :
+        metric = 'e1RM'
+    elif weight :
+        metric = 'Weight'
+    elif volume :
+        metric = 'Volume'
+
+    if e1RM or weight :   
+        fig = px.line(data[exercice], title = f'<b>Max {metric} per week<b>')
+        fig.update_layout(title_font_size=20, yaxis_title=f"<b>{metric}</b>", xaxis_title="<b>Week</b>",
+                      xaxis_title_font_size=20, yaxis_title_font_size=20, title_x=0.4)
+
+    if volume :
+        fig = px.bar(data, y=data[exercice], title = "<b>Volume per week<b>")
+        fig.update_layout(title_font_size=20, yaxis_title=f"<b>{metric}</b>", xaxis_title="<b>Week</b>",
+                      xaxis_title_font_size=20, yaxis_title_font_size=20, title_x=0.5)
+        fig.update_yaxes(range=[1500, 3100])
+    return fig
