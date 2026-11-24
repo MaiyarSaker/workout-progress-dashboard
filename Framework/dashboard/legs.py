@@ -22,7 +22,7 @@ if not data :
 
 df = load_data(data)
 
-global_evo, evo_values, e1RM_values, weight_values = global_weight_evolution(df, shoulders=True)
+global_evo, evo_values, e1RM_values, weight_values, volume_values = global_weight_evolution(df, legs=True)
 exercices = list(evo_values)
 
 with st.container(key="shoulder_insight"):

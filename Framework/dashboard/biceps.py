@@ -9,7 +9,7 @@ banner_h = int(w / 3.5)            # bandeau 4 fois plus large que haut
 top = (h - banner_h) // 2          # on garde la partie centrale
 banner = img.crop((0, top, w, top + banner_h))
 
-st.title('Shoulders', anchor=None, help=None, width="stretch",
+st.title('Biceps', anchor=None, help=None, width="stretch",
          text_alignment="center", wrap=True)
 
 st.image(banner, width="stretch")
@@ -22,7 +22,7 @@ if not data :
 
 df = load_data(data)
 
-global_evo, evo_values, e1RM_values, weight_values = global_weight_evolution(df, shoulders=True)
+global_evo, evo_values, e1RM_values, weight_values, volume_values = global_weight_evolution(df, biceps=True)
 exercices = list(evo_values)
 
 with st.container(key="shoulder_insight"):

@@ -193,6 +193,9 @@ def global_weight_evolution(df, shoulders : bool=False, back : bool=False, chest
                 weight_max_week = weight_df[mask].groupby('Semaine')['Charge'].max()
                 volume_week = weight_df[mask].groupby('Semaine')['Volume'].sum()
 
+                if (volume_week == 0).all() :
+                    volume_week = weight_df[mask].groupby('Semaine')['Rep'].sum()
+
                 e1RM_list[exercice] = e1RM_max_week
                 weight_list[exercice] = weight_max_week
                 volume_list[exercice] = volume_week
@@ -262,8 +265,8 @@ def plot_specific_exercice(data, exercice, e1RM : bool=False, weight : bool=Fals
                       xaxis_title_font_size=20, yaxis_title_font_size=20, title_x=0.4)
 
     if volume :
-        fig = px.bar(data, y=data[exercice], title = "<b>Volume per week<b>")
+        fig = px.bar(data, x=data[exercice].index, y=data[exercice].values, title = "<b>Volume per week<b>")
         fig.update_layout(title_font_size=20, yaxis_title=f"<b>{metric}</b>", xaxis_title="<b>Week</b>",
                       xaxis_title_font_size=20, yaxis_title_font_size=20, title_x=0.5)
-        fig.update_yaxes(range=[1500, 3100])
+        fig.update_yaxes(range=[0.80*data[exercice].min(), 1.05*data[exercice].max()])
     return fig
