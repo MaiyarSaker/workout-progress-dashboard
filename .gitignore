@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environnement virtuel
+.muscu_venv/
+.venv/
+
+# Fichiers sans rapport avec le projet
+default_probabilities.csv
+dscr_paths.csv
+
+# Éditeur / système
+.vscode/
+.DS_Store
+Thumbs.db

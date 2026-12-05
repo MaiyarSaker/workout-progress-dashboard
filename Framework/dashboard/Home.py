@@ -39,7 +39,7 @@ data_radio = st.radio('Whose dataset is it?', data_options, horizontal=True,
                       key="data_radio")
 
 if data_radio == 'Maiyar Dataset':
-    data = r"C:\Users\maiya\projets\Muscu\data\Recomp_stats.xlsx"
+    data = str(Path(__file__).resolve().parents[2] / "data" / "Recomp_stats.xlsx")
 
 else :
     data = st.text_input("Enter your workout data (EXCEL format):") 
