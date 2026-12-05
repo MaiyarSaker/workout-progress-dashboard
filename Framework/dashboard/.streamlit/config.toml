@@ -1,0 +1,8 @@
+[theme]
+base = "dark"
+primaryColor = "#FF6B35"            # couleur d'accent (orange "sport")
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#1A1D24"
+textColor = "#E6E6E6"
+baseRadius = "0.75rem"              # coins plus arrondis partout
+baseFontSize = 16

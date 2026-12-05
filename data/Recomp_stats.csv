@@ -1,0 +1,1838 @@
+﻿Index;Semaine;Séance;Exercice;Muscle;RIR théorique;RIR;Charge;Rep théorique;Rep;Volume;Date;Poids
+1;1;Push ;Chest press;Pecs + épaules;2;2;100;5 à 6;6;600;16-avr;84,8
+2;1;Push ;Chest press;Pecs + épaules;2;2;100;5 à 6;6;600;16-avr;84,8
+3;1;Push ;Chest press;Pecs + épaules;2;2;100;5 à 6;6;600;16-avr;84,8
+4;1;Push ;Chest press;Pecs + épaules;2;2;100;5 à 6;6;600;16-avr;84,8
+5;1;Push ;Shoulder press;Epaules;2;2;50;6 à 8;7;350;16-avr;84,8
+6;1;Push ;Shoulder press;Epaules;2;2;50;6 à 8;6;300;16-avr;84,8
+7;1;Push ;Shoulder press;Epaules;2;2;50;6 à 8;6;300;16-avr;84,8
+8;1;Push ;Shoulder press;Epaules;2;2;50;6 à 8;6;300;16-avr;84,8
+9;1;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;40;8 à 10;10;400;16-avr;84,8
+10;1;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;50;8 à 10;10;500;16-avr;84,8
+11;1;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;8;440;16-avr;84,8
+12;1;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;8;440;16-avr;84,8
+13;1;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;15;6 à 8;6;90;16-avr;84,8
+14;1;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;5;50;16-avr;84,8
+15;1;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;6;30;16-avr;84,8
+16;1;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;5;25;16-avr;84,8
+17;1;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;16-avr;84,8
+18;1;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;16-avr;84,8
+19;1;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;12;108;16-avr;84,8
+20;1;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;12;90;16-avr;84,8
+21;1;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;10;590;16-avr;84,8
+22;1;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;9;531;16-avr;84,8
+23;1;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;11;594;16-avr;84,8
+24;1;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;9;486;16-avr;84,8
+25;1;Push ;Pec deck;Pecs + épaules;0 ou 1;0;41;12;11;451;16-avr;84,8
+26;1;Push ;Pec deck;Pecs + épaules;0 ou 1;0;39,3;12;10;393;16-avr;84,8
+27;1;Push ;Pec deck;Pecs + épaules;0 ou 1;0;32;12;12;384;16-avr;84,8
+28;1;Push ;Pec deck;Pecs + épaules;0 ou 1;0;32;12;12;384;16-avr;84,8
+29;1;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;6;45;18-avr;84,8
+30;1;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;6;45;18-avr;84,8
+31;1;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;5;37,5;18-avr;84,8
+32;1;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;5;37,5;18-avr;84,8
+33;1;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;4;30;18-avr;84,8
+34;1;Pull;Tirage machine convergente;Dos;1 ou 2;2;70;6 à 8;7;490;18-avr;84,8
+35;1;Pull;Tirage machine convergente;Dos;1 ou 2;2;70;6 à 8;6;420;18-avr;84,8
+36;1;Pull;Tirage machine convergente;Dos;1 ou 2;2;70;6 à 8;7;490;18-avr;84,8
+37;1;Pull;Tirage machine convergente;Dos;1 ou 2;2;70;6 à 8;7;490;18-avr;84,8
+38;1;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;6;15;18-avr;84,8
+39;1;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;5;12,5;18-avr;84,8
+40;1;Pull;Tractions suppination lestées;Dos;1;0;0;6 à 8;5;0;18-avr;84,8
+41;1;Pull;Tirage poitrine prise serrée;Dos;1;1;66;10;9;594;18-avr;84,8
+42;1;Pull;Tirage poitrine prise serrée;Dos;1;1;59;10;10;590;18-avr;84,8
+43;1;Pull;Tirage poitrine prise serrée;Dos;1;1;59;10;10;590;18-avr;84,8
+44;1;Pull;Tirage poitrine prise large;Dos;1;1;52;10 à 12;14;728;18-avr;84,8
+45;1;Pull;Tirage poitrine prise large;Dos;1;1;52;10 à 12;12;624;18-avr;84,8
+46;1;Pull;Tirage poitrine prise large;Dos;1;1;52;10 à 12;10;520;18-avr;84,8
+47;1;Pull;Face pull;Dos;0 ou 1;0;18;15;18;324;18-avr;84,8
+48;1;Pull;Face pull;Dos;0 ou 1;0;23;15;15;345;18-avr;84,8
+49;1;Pull;Face pull;Dos;0 ou 1;0;23;15;15;345;18-avr;84,8
+50;1;Pull;Curl marteau;Biceps;1;1;59;8 à 10;7;413;18-avr;84,8
+51;1;Pull;Curl marteau;Biceps;1;1;50;8 à 10;10;500;18-avr;84,8
+52;1;Pull;Curl marteau;Biceps;1;1;50;8 à 10;8;400;18-avr;84,8
+53;1;Pull;Curl marteau;Biceps;1;1;45;8 à 10;10;450;18-avr;84,8
+54;1;Pull;Triceps maintien;Triceps;0;0;64;8 à 10;12;768;18-avr;84,8
+55;1;Pull;Triceps maintien;Triceps;0;0;68;8 à 10;9;612;18-avr;84,8
+56;1;Pull;Triceps maintien;Triceps;0;0;68;8 à 10;7;476;18-avr;84,8
+57;1;Pull;Triceps maintien;Triceps;0;0;63;8 à 10;8;504;18-avr;84,8
+58;1;Leg;Presse ;Leg;1;1;290;8 à 10;8;2320;19-avr;84,8
+59;1;Leg;Presse ;Leg;1;1;290;8 à 10;8;2320;19-avr;84,8
+60;1;Leg;Presse ;Leg;1;1;290;8 à 10;8;2320;19-avr;84,8
+61;1;Leg;Presse ;Leg;1;1;290;8 à 10;8;2320;19-avr;84,8
+62;1;Leg;Squat machine;Leg;1;1;149;6 à 8;8;1192;19-avr;84,8
+63;1;Leg;Squat machine;Leg;1;1;149;6 à 8;8;1192;19-avr;84,8
+64;1;Leg;Squat machine;Leg;1;1;149;6 à 8;7;1043;19-avr;84,8
+65;1;Leg;Squat machine;Leg;1;1;144;6 à 8;7;1008;19-avr;84,8
+66;1;Leg;Extension cuisses;Leg;0;0;100;6 à 8;8;800;19-avr;84,8
+67;1;Leg;Extension cuisses;Leg;0;0;107;6 à 8;8;856;19-avr;84,8
+68;1;Leg;Extension cuisses;Leg;0;0;107;6 à 8;6;642;19-avr;84,8
+69;1;Leg;Extension cuisses;Leg;0;0;100;6 à 8;6;600;19-avr;84,8
+70;1;Upper A;Chest press incliné;Pecs + épaules;2;2;70;6 à 8;8;560;20-avr;84,8
+71;1;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;6;480;20-avr;84,8
+72;1;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;6;480;20-avr;84,8
+73;1;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;5;400;20-avr;84,8
+74;1;Upper A;Tirage machine convergente;Dos;1 ou 2;1;70;8 à 10;10;700;20-avr;84,8
+75;1;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;8;640;20-avr;84,8
+76;1;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;7;560;20-avr;84,8
+77;1;Upper A;Tirage machine convergente;Dos;1 ou 2;1;70;8 à 10;8;560;20-avr;84,8
+78;1;Upper A;Chest press  ;Pecs;1;1;80;8 à 10;10;800;20-avr;84,8
+79;1;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;7;630;20-avr;84,8
+80;1;Upper A;Chest press  ;Pecs;1;1;80;8 à 10;7;560;20-avr;84,8
+81;1;Upper A;Tirage poitrine prise large;Dos;1;5;59;10 à 12;12;708;20-avr;84,8
+82;1;Upper A;Tirage poitrine prise large;Dos;1;1;73;10 à 12;10;730;20-avr;84,8
+83;1;Upper A;Tirage poitrine prise large;Dos;1;1;68,3;10 à 12;10;683;20-avr;84,8
+84;1;Upper A;Tirage poitrine prise large;Dos;1;1;66;10 à 12;10;660;20-avr;84,8
+85;1;Upper A;Pec deck;Pecs   ;0 ou 1;0;45;10 à 12;12;540;20-avr;84,8
+86;1;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;9;450;20-avr;84,8
+87;1;Upper A;Pec deck;Pecs   ;0 ou 1;0;45;10 à 12;9;405;20-avr;84,8
+88;1;Upper A;Face pull;Dos;0 ou 1;0;27;12;12;324;20-avr;84,8
+89;1;Upper A;Face pull;Dos;0 ou 1;0;32;12;12;384;20-avr;84,8
+90;1;Upper A;Face pull;Dos;0 ou 1;0;32;12;12;384;20-avr;84,8
+91;1;Upper A;Curl poulie;Biceps;0 ou 1;0;23;10;10;230;20-avr;84,8
+92;1;Upper A;Curl poulie;Biceps;0 ou 1;0;23;10;9;207;20-avr;84,8
+93;1;Upper A;Curl poulie;Biceps;0 ou 1;0;21,3;10;8;170,4;20-avr;84,8
+94;1;Upper A;Triceps maintien;Triceps;0 ou 1;0;59;10;12;708;20-avr;84,8
+95;1;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;10;640;20-avr;84,8
+96;1;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;7;448;20-avr;84,8
+97;1;Upper B;Shoulder press;Epaules;1 ou 2;1;50;8 à 10;10;500;21-avr;84,8
+98;1;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;9;495;21-avr;84,8
+99;1;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;7;385;21-avr;84,8
+100;1;Upper B;Shoulder press;Epaules;1 ou 2;1;50;8 à 10;7;350;21-avr;84,8
+101;1;Upper B;Tractions ;Dos;0;0;0;AMRAP;14;0;21-avr;84,8
+102;1;Upper B;Tractions ;Dos;0;0;0;AMRAP;9;0;21-avr;84,8
+103;1;Upper B;Tractions ;Dos;0;0;0;AMRAP;7;0;21-avr;84,8
+104;1;Upper B;Tractions ;Dos;0;0;0;AMRAP;5;0;21-avr;84,8
+105;1;Upper B;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;21-avr;84,8
+106;1;Upper B;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;21-avr;84,8
+107;1;Upper B;Elévations latérales;Epaules;0 ou 1;0;6,8;12 à 15;14;95,2;21-avr;84,8
+108;1;Upper B;Elévations latérales;Epaules;0 ou 1;0;6,8;12 à 15;14;95,2;21-avr;84,8
+109;1;Upper B;Elévations latérales;Epaules;0 ou 1;0;6,8;12 à 15;15;102;21-avr;84,8
+110;1;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;12;1116;21-avr;84,8
+111;1;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;12;1116;21-avr;84,8
+112;1;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;12;1032;21-avr;84,8
+113;1;Upper B;Oiseau;Dos + épaules;0 ou 1;0;79;12 à 15;13;1027;21-avr;84,8
+114;1;Upper B;Oiseau;Dos + épaules;0 ou 1;0;79;12 à 15;11;869;21-avr;84,8
+113;1;Upper B;Shrug;Trapèzes;0;0;60;10;15;900;21-avr;84,8
+114;1;Upper B;Shrug;Trapèzes;0;0;80;10;10;800;21-avr;84,8
+115;1;Upper B;Shrug;Trapèzes;0;0;80;10;10;800;21-avr;84,8
+116;1;Upper B;Curl pupitre;Biceps;0;0;45;10;15;675;21-avr;84,8
+117;1;Upper B;Curl pupitre;Biceps;0;0;54;10;10;540;21-avr;84,8
+118;1;Upper B;Curl pupitre;Biceps;0;0;52;10;10;520;21-avr;84,8
+119;1;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;24;0;21-avr;84,8
+120;1;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;14;0;21-avr;84,8
+121;1;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;9;0;21-avr;84,8
+122;2;Push ;Chest press;Pecs + épaules;2;2;105;5 à 6;6;630;23-avr;84,8
+123;2;Push ;Chest press;Pecs + épaules;2;2;105;5 à 6;6;630;23-avr;84,8
+124;2;Push ;Chest press;Pecs + épaules;2;2;105;5 à 6;5;525;23-avr;84,8
+125;2;Push ;Chest press;Pecs + épaules;2;2;105;5 à 6;6;630;23-avr;84,8
+126;2;Push ;Shoulder press;Epaules;2;2;55;6 à 8;6;330;23-avr;84,8
+127;2;Push ;Shoulder press;Epaules;2;2;55;6 à 8;6;330;23-avr;84,8
+128;2;Push ;Shoulder press;Epaules;2;2;50;6 à 8;6;300;23-avr;84,8
+129;2;Push ;Shoulder press;Epaules;2;2;50;6 à 8;5;250;23-avr;84,8
+130;2;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;10;550;23-avr;84,8
+131;2;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;8;440;23-avr;84,8
+132;2;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;7;385;23-avr;84,8
+133;2;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;50;8 à 10;8;400;23-avr;84,8
+134;2;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;15;6 à 8;5;75;23-avr;84,8
+135;2;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;5;50;23-avr;84,8
+136;2;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;4;20;23-avr;84,8
+137;2;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;0;6 à 8;5;0;23-avr;84,8
+138;2;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;23-avr;84,8
+139;2;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;23-avr;84,8
+140;2;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;12;108;23-avr;84,8
+141;2;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;12;90;23-avr;84,8
+142;2;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;10;590;23-avr;84,8
+143;2;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;11;594;23-avr;84,8
+144;2;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;10;540;23-avr;84,8
+145;2;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;10;540;23-avr;84,8
+146;2;Push ;Pec deck;Pecs + épaules;0 ou 1;0;36;12;12;432;23-avr;84,8
+147;2;Push ;Pec deck;Pecs + épaules;0 ou 1;0;41;12;12;492;23-avr;84,8
+148;2;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;12;540;23-avr;84,8
+149;2;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;9;405;23-avr;84,8
+150;2;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;6;45;27-avr;84,8
+151;2;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;6;60;27-avr;84,8
+152;2;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;5;50;27-avr;84,8
+153;2;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;6;45;27-avr;84,8
+154;2;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;4;30;27-avr;84,8
+155;2;Pull;Tirage machine convergente;Dos;1 ou 2;2;70;6 à 8;8;560;27-avr;84,8
+156;2;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;7;525;27-avr;84,8
+157;2;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;6;450;27-avr;84,8
+158;2;Pull;Tirage machine convergente;Dos;1 ou 2;2;70;6 à 8;6;420;27-avr;84,8
+159;2;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;27-avr;84,8
+160;2;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;5;12,5;27-avr;84,8
+161;2;Pull;Tractions suppination lestées;Dos;1;0;0;6 à 8;5;0;27-avr;84,8
+162;2;Pull;Tirage poitrine prise serrée;Dos;1;1;66;10;10;660;27-avr;84,8
+163;2;Pull;Tirage poitrine prise serrée;Dos;1;1;66;10;8;528;27-avr;84,8
+164;2;Pull;Tirage poitrine prise serrée;Dos;1;1;59;10;9;531;27-avr;84,8
+165;2;Pull;Tirage poitrine prise large;Dos;1;1;59;10 à 12;12;708;27-avr;84,8
+166;2;Pull;Tirage poitrine prise large;Dos;1;1;59;10 à 12;10;590;27-avr;84,8
+167;2;Pull;Tirage poitrine prise large;Dos;1;1;59;10 à 12;10;590;27-avr;84,8
+168;2;Pull;Face pull;Dos;0 ou 1;0;27;15;15;405;27-avr;84,8
+169;2;Pull;Face pull;Dos;0 ou 1;0;32;15;15;480;27-avr;84,8
+170;2;Pull;Face pull;Dos;0 ou 1;0;32;15;15;480;27-avr;84,8
+171;2;Pull;Curl marteau;Biceps;1;1;59;8 à 10;8;472;27-avr;84,8
+172;2;Pull;Curl marteau;Biceps;1;1;50;8 à 10;11;550;27-avr;84,8
+173;2;Pull;Curl marteau;Biceps;1;1;54;8 à 10;8;432;27-avr;84,8
+174;2;Pull;Curl marteau;Biceps;1;1;50;8 à 10;10;500;27-avr;84,8
+175;2;Pull;Triceps maintien;Triceps;0;0;68;8 à 10;12;816;27-avr;84,8
+176;2;Pull;Triceps maintien;Triceps;0;0;73;8 à 10;7;511;27-avr;84,8
+177;2;Pull;Triceps maintien;Triceps;0;0;64;8 à 10;10;640;27-avr;84,8
+178;2;Pull;Triceps maintien;Triceps;0;0;64;8 à 10;8;512;27-avr;84,8
+179;2;Leg;Presse ;Leg;1;1;300;8 à 10;10;3000;28-avr;84,8
+180;2;Leg;Presse ;Leg;1;1;300;8 à 10;8;2400;28-avr;84,8
+181;2;Leg;Presse ;Leg;1;1;300;8 à 10;8;2400;28-avr;84,8
+182;2;Leg;Presse ;Leg;1;1;300;8 à 10;8;2400;28-avr;84,8
+183;2;Leg;Squat machine;Leg;1;1;149;6 à 8;8;1192;28-avr;84,8
+184;2;Leg;Squat machine;Leg;1;1;149;6 à 8;8;1192;28-avr;84,8
+185;2;Leg;Squat machine;Leg;1;1;149;6 à 8;8;1192;28-avr;84,8
+186;2;Leg;Squat machine;Leg;1;1;149;6 à 8;8;1192;28-avr;84,8
+187;2;Leg;Extension cuisses;Leg;0;0;107;6 à 8;10;1070;28-avr;84,8
+188;2;Leg;Extension cuisses;Leg;0;0;113;6 à 8;5;565;28-avr;84,8
+189;2;Leg;Extension cuisses;Leg;0;0;100;6 à 8;7;700;28-avr;84,8
+190;2;Leg;Extension cuisses;Leg;0;0;93;6 à 8;8;744;28-avr;84,8
+191;2;Leg;Triceps maintien;Triceps;0;0;73;8 à 10;10;730;28-avr;84,8
+192;2;Leg;Triceps maintien;Triceps;0;0;73;8 à 10;8;584;28-avr;84,8
+193;2;Leg;Triceps maintien;Triceps;0;0;64;8 à 10;10;640;28-avr;84,8
+194;2;Leg;Triceps maintien;Triceps;0;0;59;8 à 10;10;590;28-avr;84,8
+195;2;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;8;640;29-avr;84,8
+196;2;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;7;560;29-avr;84,8
+197;2;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;5;400;29-avr;84,8
+198;2;Upper A;Chest press incliné;Pecs + épaules;2;2;70;6 à 8;7;490;29-avr;84,8
+199;2;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;10;800;29-avr;84,8
+200;2;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;6;480;29-avr;84,8
+201;2;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;6;480;29-avr;84,8
+202;2;Upper A;Tirage machine convergente;Dos;1 ou 2;1;70;8 à 10;8;560;29-avr;84,8
+203;2;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;9;810;29-avr;84,8
+204;2;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;6;540;29-avr;84,8
+205;2;Upper A;Chest press  ;Pecs;1;1;80;8 à 10;8;640;29-avr;84,8
+206;2;Upper A;Tirage poitrine prise large;Dos;1;5;73;10 à 12;12;876;29-avr;84,8
+207;2;Upper A;Tirage poitrine prise large;Dos;1;1;73;10 à 12;10;730;29-avr;84,8
+208;2;Upper A;Tirage poitrine prise large;Dos;1;1;73;10 à 12;10;730;29-avr;84,8
+209;2;Upper A;Tirage poitrine prise large;Dos;1;1;66;10 à 12;10;660;29-avr;84,8
+210;2;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;11;550;29-avr;84,8
+211;2;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;9;450;29-avr;84,8
+212;2;Upper A;Pec deck;Pecs   ;0 ou 1;0;45;10 à 12;10;450;29-avr;84,8
+213;2;Upper A;Face pull;Dos;0 ou 1;0;36;12;12;432;29-avr;84,8
+214;2;Upper A;Face pull;Dos;0 ou 1;0;36;12;12;432;29-avr;84,8
+215;2;Upper A;Face pull;Dos;0 ou 1;0;36;12;12;432;29-avr;84,8
+216;2;Upper A;Curl poulie;Biceps;0 ou 1;0;23;10;9;207;29-avr;84,8
+217;2;Upper A;Curl poulie;Biceps;0 ou 1;0;20,3;10;9;182,7;29-avr;84,8
+218;2;Upper A;Curl poulie;Biceps;0 ou 1;0;18;10;10;180;29-avr;84,8
+219;2;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;12;768;29-avr;84,8
+220;2;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;10;640;29-avr;84,8
+221;2;Upper A;Triceps maintien;Triceps;0 ou 1;0;61,3;10;9;551,7;29-avr;84,8
+222;2;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;10;550;30-avr;84,8
+223;2;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;9;495;30-avr;84,8
+224;2;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;8;440;30-avr;84,8
+225;2;Upper B;Shoulder press;Epaules;1 ou 2;1;50;8 à 10;8;400;30-avr;84,8
+226;2;Upper B;Tractions ;Dos;0;0;0;AMRAP;15;0;30-avr;84,8
+227;2;Upper B;Tractions ;Dos;0;0;0;AMRAP;10;0;30-avr;84,8
+228;2;Upper B;Tractions ;Dos;0;0;0;AMRAP;7;0;30-avr;84,8
+229;2;Upper B;Tractions ;Dos;0;0;0;AMRAP;6;0;30-avr;84,8
+230;2;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;36;12 à 15;15;540;30-avr;84,8
+231;2;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;15;615;30-avr;84,8
+232;2;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;14;574;30-avr;84,8
+233;2;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;12;492;30-avr;84,8
+234;2;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;36;12 à 15;12;432;30-avr;84,8
+235;2;Upper B;Oiseau;Dos + épaules;0 ou 1;0;100;12 à 15;12;1200;30-avr;84,8
+236;2;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;12;1116;30-avr;84,8
+237;2;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;10;930;30-avr;84,8
+238;2;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;11;946;30-avr;84,8
+239;2;Upper B;Shrug poulie;Trapèzes;0;0;73;10;15;1095;30-avr;84,8
+240;2;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;30-avr;84,8
+241;2;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;30-avr;84,8
+242;2;Upper B;Curl pupitre;Biceps;0;0;54;10;12;648;30-avr;84,8
+243;2;Upper B;Curl pupitre;Biceps;0;0;54;10;10;540;30-avr;84,8
+244;2;Upper B;Curl pupitre;Biceps;0;0;52;10;10;520;30-avr;84,8
+245;2;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;25;0;30-avr;84,8
+246;2;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;15;0;30-avr;84,8
+247;2;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;10;0;30-avr;84,8
+248;2;Upper B;Triceps maintien;Triceps;0 ou 1;0;59;10;10;590;30-avr;84,8
+249;2;Upper B;Triceps maintien;Triceps;0 ou 1;0;54;10;11;594;30-avr;84,8
+250;2;Upper B;Triceps maintien;Triceps;0 ou 1;0;54;10;8;432;30-avr;84,8
+251;3;Push ;Chest press;Pecs + épaules;2;2;105;5 à 6;6;630;02-mai;84,8
+252;3;Push ;Chest press;Pecs + épaules;2;2;105;5 à 6;6;630;02-mai;84,8
+253;3;Push ;Chest press;Pecs + épaules;2;2;105;5 à 6;5;525;02-mai;84,8
+254;3;Push ;Chest press;Pecs + épaules;2;2;105;5 à 6;6;630;02-mai;84,8
+255;3;Push ;Shoulder press;Epaules;2;2;55;6 à 8;6;330;02-mai;84,8
+256;3;Push ;Shoulder press;Epaules;2;2;55;6 à 8;6;330;02-mai;84,8
+257;3;Push ;Shoulder press;Epaules;2;2;50;6 à 8;6;300;02-mai;84,8
+258;3;Push ;Shoulder press;Epaules;2;2;50;6 à 8;5;250;02-mai;84,8
+259;3;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;10;550;02-mai;84,8
+260;3;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;8;440;02-mai;84,8
+261;3;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;7;385;02-mai;84,8
+262;3;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;50;8 à 10;8;400;02-mai;84,8
+263;3;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;15;6 à 8;5;75;02-mai;84,8
+264;3;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;5;50;02-mai;84,8
+265;3;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;4;20;02-mai;84,8
+266;3;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;0;6 à 8;5;0;02-mai;84,8
+267;3;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;02-mai;84,8
+268;3;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;02-mai;84,8
+269;3;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;12;108;02-mai;84,8
+270;3;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;12;90;02-mai;84,8
+271;3;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;10;590;02-mai;84,8
+272;3;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;11;594;02-mai;84,8
+273;3;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;10;540;02-mai;84,8
+274;3;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;10;540;02-mai;84,8
+275;3;Push ;Pec deck;Pecs + épaules;0 ou 1;0;36;12;12;432;02-mai;84,8
+276;3;Push ;Pec deck;Pecs + épaules;0 ou 1;0;41;12;12;492;02-mai;84,8
+277;3;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;12;540;02-mai;84,8
+278;3;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;9;405;02-mai;84,8
+279;3;Pull;Tractions pronation lestées;Dos;1;1;11,25;5 à 6;6;67,5;03-mai;84,8
+280;3;Pull;Tractions pronation lestées;Dos;1;1;11,25;5 à 6;6;67,5;03-mai;84,8
+281;3;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;5;50;03-mai;84,8
+282;3;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;5;37,5;03-mai;84,8
+283;3;Pull;Tractions pronation lestées;Dos;1;1;5;5 à 6;5;25;03-mai;84,8
+284;3;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;8;600;03-mai;84,8
+285;3;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;7;525;03-mai;84,8
+286;3;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;6;450;03-mai;84,8
+287;3;Pull;Tirage machine convergente;Dos;1 ou 2;2;70;6 à 8;6;420;03-mai;84,8
+288;3;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;03-mai;84,8
+289;3;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;6;15;03-mai;84,8
+290;3;Pull;Tractions suppination lestées;Dos;1;0;0;6 à 8;6;0;03-mai;84,8
+291;3;Pull;Tirage poitrine prise serrée;Dos;1;1;73;10;7;511;03-mai;84,8
+292;3;Pull;Tirage poitrine prise serrée;Dos;1;1;59;10;10;590;03-mai;84,8
+293;3;Pull;Tirage poitrine prise serrée;Dos;1;1;59;10;9;531;03-mai;84,8
+294;3;Pull;Tirage poitrine prise large;Dos;1;1;61,3;10 à 12;11;674,3;03-mai;84,8
+295;3;Pull;Tirage poitrine prise large;Dos;1;1;61,3;10 à 12;10;613;03-mai;84,8
+296;3;Pull;Tirage poitrine prise large;Dos;1;1;59;10 à 12;10;590;03-mai;84,8
+297;3;Pull;Face pull;Dos;0 ou 1;0;34,3;15;15;514,5;03-mai;84,8
+298;3;Pull;Face pull;Dos;0 ou 1;0;34,3;15;13;445,9;03-mai;84,8
+299;3;Pull;Face pull;Dos;0 ou 1;0;32;15;15;480;03-mai;84,8
+300;3;Pull;Curl marteau;Biceps;1;1;59;8 à 10;8;472;03-mai;84,8
+301;3;Pull;Curl marteau;Biceps;1;1;54;8 à 10;9;486;03-mai;84,8
+302;3;Pull;Curl marteau;Biceps;1;1;50;8 à 10;9;450;03-mai;84,8
+303;3;Pull;Curl marteau;Biceps;1;1;45;8 à 10;12;540;03-mai;84,8
+304;3;Pull;Triceps maintien;Triceps;0;0;73;8 à 10;10;730;03-mai;84,8
+305;3;Pull;Triceps maintien;Triceps;0;0;68;8 à 10;10;680;03-mai;84,8
+306;3;Pull;Triceps maintien;Triceps;0;0;64;8 à 10;11;704;03-mai;84,8
+307;3;Pull;Triceps maintien;Triceps;0;0;64;8 à 10;9;576;03-mai;84,8
+308;3;Leg;Presse ;Leg;1;1;310;8 à 10;10;3100;05-mai;84,8
+309;3;Leg;Presse ;Leg;1;1;310;8 à 10;10;3100;05-mai;84,8
+310;3;Leg;Presse ;Leg;1;1;310;8 à 10;8;2480;05-mai;84,8
+311;3;Leg;Presse ;Leg;1;1;310;8 à 10;8;2480;05-mai;84,8
+312;3;Leg;Squat machine;Leg;1;1;154;6 à 8;8;1232;05-mai;84,8
+313;3;Leg;Squat machine;Leg;1;1;154;6 à 8;8;1232;05-mai;84,8
+314;3;Leg;Squat machine;Leg;1;1;154;6 à 8;8;1232;05-mai;84,8
+315;3;Leg;Squat machine;Leg;1;1;154;6 à 8;8;1232;05-mai;84,8
+316;3;Leg;Extension cuisses;Leg;0;0;113;6 à 8;8;904;05-mai;84,8
+317;3;Leg;Extension cuisses;Leg;0;0;107;6 à 8;7;749;05-mai;84,8
+318;3;Leg;Extension cuisses;Leg;0;0;100;6 à 8;7;700;05-mai;84,8
+319;3;Leg;Extension cuisses;Leg;0;0;93;6 à 8;7;651;05-mai;84,8
+320;3;Leg;Triceps maintien;Triceps;0;0;73;8 à 10;11;803;05-mai;84,8
+321;3;Leg;Triceps maintien;Triceps;0;0;68;8 à 10;11;748;05-mai;84,8
+322;3;Leg;Triceps maintien;Triceps;0;0;64;8 à 10;11;704;05-mai;84,8
+323;3;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;8;680;06-mai;
+324;3;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;7;595;06-mai;
+325;3;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;7;560;06-mai;
+326;3;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;6;480;06-mai;
+327;3;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;10;800;06-mai;
+328;3;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;8;640;06-mai;
+329;3;Upper A;Tirage machine convergente;Dos;1 ou 2;1;75;8 à 10;8;600;06-mai;
+330;3;Upper A;Tirage machine convergente;Dos;1 ou 2;1;70;8 à 10;8;560;06-mai;
+331;3;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;10;900;06-mai;
+332;3;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;8;720;06-mai;
+333;3;Upper A;Chest press  ;Pecs;1;1;80;8 à 10;8;640;06-mai;
+334;3;Upper A;Tirage poitrine prise large;Dos;1;5;75,5;10 à 12;12;906;06-mai;
+335;3;Upper A;Tirage poitrine prise large;Dos;1;1;75,5;10 à 12;11;830,5;06-mai;
+336;3;Upper A;Tirage poitrine prise large;Dos;1;1;73;10 à 12;10;730;06-mai;
+337;3;Upper A;Tirage poitrine prise large;Dos;1;1;66;10 à 12;10;660;06-mai;
+338;3;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;12;600;06-mai;
+339;3;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;11;550;06-mai;
+340;3;Upper A;Pec deck;Pecs   ;0 ou 1;0;45;10 à 12;11;495;06-mai;
+341;3;Upper A;Face pull;Dos;0 ou 1;0;38,3;12;12;459,6;06-mai;
+342;3;Upper A;Face pull;Dos;0 ou 1;0;38,3;12;12;459,6;06-mai;
+343;3;Upper A;Face pull;Dos;0 ou 1;0;38,3;12;12;459,6;06-mai;
+344;3;Upper A;Curl poulie;Biceps;0 ou 1;0;23;10;10;230;06-mai;
+345;3;Upper A;Curl poulie;Biceps;0 ou 1;0;20,3;10;10;203;06-mai;
+346;3;Upper A;Curl poulie;Biceps;0 ou 1;0;20,3;10;9;182,7;06-mai;
+347;3;Upper A;Triceps maintien;Triceps;0 ou 1;0;68;10;11;748;06-mai;
+348;3;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;11;704;06-mai;
+349;3;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;10;640;06-mai;
+350;3;Upper B;Shoulder press;Epaules;1 ou 2;1;60;8 à 10;9;540;07-mai;
+351;3;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;10;550;07-mai;
+352;3;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;7;385;07-mai;
+353;3;Upper B;Shoulder press;Epaules;1 ou 2;1;50;8 à 10;8;400;07-mai;
+354;3;Upper B;Tractions ;Dos;0;0;0;AMRAP;16;0;07-mai;
+355;3;Upper B;Tractions ;Dos;0;0;0;AMRAP;11;0;07-mai;
+356;3;Upper B;Tractions ;Dos;0;0;0;AMRAP;8;0;07-mai;
+357;3;Upper B;Tractions ;Dos;0;0;0;AMRAP;6;0;07-mai;
+358;3;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;45;12 à 15;14;630;07-mai;
+359;3;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;15;615;07-mai;
+360;3;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;14;574;07-mai;
+361;3;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;13;533;07-mai;
+362;3;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;36;12 à 15;14;504;07-mai;
+363;3;Upper B;Oiseau;Dos + épaules;0 ou 1;0;100;12 à 15;12;1200;07-mai;
+364;3;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;12;1116;07-mai;
+365;3;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;12;1032;07-mai;
+366;3;Upper B;Oiseau;Dos + épaules;0 ou 1;0;79;12 à 15;15;1185;07-mai;
+367;3;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;07-mai;
+368;3;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;07-mai;
+369;3;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;07-mai;
+370;3;Upper B;Curl pupitre;Biceps;0;0;59;10;10;590;07-mai;
+371;3;Upper B;Curl pupitre;Biceps;0;0;54;10;10;540;07-mai;
+372;3;Upper B;Curl pupitre;Biceps;0;0;50;10;10;500;07-mai;
+373;3;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;26;0;07-mai;
+374;3;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;15;0;07-mai;
+375;3;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;11;0;07-mai;
+376;3;Upper B;Triceps maintien;Triceps;0 ou 1;0;59;10;11;649;07-mai;
+377;3;Upper B;Triceps maintien;Triceps;0 ou 1;0;59;10;9;531;07-mai;
+378;3;Upper B;Triceps maintien;Triceps;0 ou 1;0;50;10;10;500;07-mai;
+379;4;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;6;660;09-mai;
+380;4;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;6;660;09-mai;
+381;4;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;6;660;09-mai;
+382;4;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;5;550;09-mai;
+383;4;Push ;Shoulder press;Epaules;2;2;55;6 à 8;8;440;09-mai;
+384;4;Push ;Shoulder press;Epaules;2;2;55;6 à 8;7;385;09-mai;
+385;4;Push ;Shoulder press;Epaules;2;2;55;6 à 8;5;275;09-mai;
+386;4;Push ;Shoulder press;Epaules;2;2;45;6 à 8;7;315;09-mai;
+387;4;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;9;540;09-mai;
+388;4;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;8;480;09-mai;
+389;4;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;8;440;09-mai;
+390;4;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;50;8 à 10;9;450;09-mai;
+391;4;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;8;80;09-mai;
+392;4;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;7;70;09-mai;
+393;4;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;7,5;6 à 8;7;52,5;09-mai;
+394;4;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;7,5;6 à 8;4;30;09-mai;
+395;4;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;09-mai;
+396;4;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;09-mai;
+397;4;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;09-mai;
+398;4;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;15;112,5;09-mai;
+399;4;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;10;590;09-mai;
+400;4;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;11;594;09-mai;
+401;4;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;10;540;09-mai;
+402;4;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;10;540;09-mai;
+403;4;Push ;Pec deck;Pecs + épaules;0 ou 1;0;50;12;11;550;09-mai;
+404;4;Push ;Pec deck;Pecs + épaules;0 ou 1;0;50;12;9;450;09-mai;
+405;4;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;10;450;09-mai;
+406;4;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;9;405;09-mai;
+407;4;Pull;Tractions pronation lestées;Dos;1;1;12,5;5 à 6;5;62,5;10-mai;
+408;4;Pull;Tractions pronation lestées;Dos;1;1;11,25;5 à 6;6;67,5;10-mai;
+409;4;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;5;50;10-mai;
+410;4;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;5;37,5;10-mai;
+411;4;Pull;Tractions pronation lestées;Dos;1;1;5;5 à 6;6;30;10-mai;
+412;4;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;8;600;10-mai;
+413;4;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;8;600;10-mai;
+414;4;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;6;450;10-mai;
+415;4;Pull;Tirage machine convergente;Dos;1 ou 2;2;70;6 à 8;7;490;10-mai;
+416;4;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;10-mai;
+417;4;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;6;15;10-mai;
+418;4;Pull;Tractions suppination lestées;Dos;1;0;0;6 à 8;6;0;10-mai;
+419;4;Pull;Tirage poitrine prise serrée;Dos;1;1;66;10;10;660;10-mai;
+420;4;Pull;Tirage poitrine prise serrée;Dos;1;1;66;10;10;660;10-mai;
+421;4;Pull;Tirage poitrine prise serrée;Dos;1;1;66;10;10;660;10-mai;
+422;4;Pull;Tirage poitrine prise large;Dos;1;1;61,3;10 à 12;12;735,6;10-mai;
+423;4;Pull;Tirage poitrine prise large;Dos;1;1;61,3;10 à 12;12;735,6;10-mai;
+424;4;Pull;Tirage poitrine prise large;Dos;1;1;61,3;10 à 12;10;613;10-mai;
+425;4;Pull;Face pull;Dos;0 ou 1;0;34,3;15;15;514,5;10-mai;
+426;4;Pull;Face pull;Dos;0 ou 1;0;34,3;15;13;445,9;10-mai;
+427;4;Pull;Face pull;Dos;0 ou 1;0;32;15;15;480;10-mai;
+428;4;Pull;Curl marteau;Biceps;1;1;59;8 à 10;8;472;10-mai;
+429;4;Pull;Curl marteau;Biceps;1;1;54;8 à 10;9;486;10-mai;
+430;4;Pull;Curl marteau;Biceps;1;1;50;8 à 10;9;450;10-mai;
+431;4;Pull;Curl marteau;Biceps;1;1;45;8 à 10;12;540;10-mai;
+432;4;Pull;Triceps maintien;Triceps;0;0;73;8 à 10;10;730;10-mai;
+433;4;Pull;Triceps maintien;Triceps;0;0;68;8 à 10;10;680;10-mai;
+434;4;Pull;Triceps maintien;Triceps;0;0;64;8 à 10;11;704;10-mai;
+435;4;Pull;Triceps maintien;Triceps;0;0;64;8 à 10;9;576;10-mai;
+436;4;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;8;680;12-mai;
+437;4;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;7;595;12-mai;
+438;4;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;7;560;12-mai;
+439;4;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;6;480;12-mai;
+440;4;Upper A;Tirage machine convergente;Dos;1 ou 2;1;85;8 à 10;10;850;12-mai;
+441;4;Upper A;Tirage machine convergente;Dos;1 ou 2;1;85;8 à 10;6;510;12-mai;
+442;4;Upper A;Tirage machine convergente;Dos;1 ou 2;1;75;8 à 10;8;600;12-mai;
+443;4;Upper A;Tirage machine convergente;Dos;1 ou 2;1;75;8 à 10;8;600;12-mai;
+444;4;Upper A;Chest press  ;Pecs;1;1;95;8 à 10;8;760;12-mai;
+445;4;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;5;450;12-mai;
+446;4;Upper A;Chest press  ;Pecs;1;1;80;8 à 10;6;480;12-mai;
+447;4;Upper A;Tirage poitrine prise large;Dos;1;5;79;10 à 12;10;790;12-mai;
+448;4;Upper A;Tirage poitrine prise large;Dos;1;1;75,5;10 à 12;12;906;12-mai;
+449;4;Upper A;Tirage poitrine prise large;Dos;1;1;75,5;10 à 12;11;830,5;12-mai;
+450;4;Upper A;Tirage poitrine prise large;Dos;1;1;73;10 à 12;9;657;12-mai;
+451;4;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;12;600;12-mai;
+452;4;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;11;550;12-mai;
+453;4;Upper A;Pec deck;Pecs   ;0 ou 1;0;45;10 à 12;11;495;12-mai;
+454;4;Upper A;Face pull;Dos;0 ou 1;0;38,3;12;12;459,6;12-mai;
+455;4;Upper A;Face pull;Dos;0 ou 1;0;38,3;12;12;459,6;12-mai;
+456;4;Upper A;Face pull;Dos;0 ou 1;0;38,3;12;12;459,6;12-mai;
+457;4;Upper A;Curl pupitre;Biceps;0 ou 1;0;61,3;10;9;551,7;12-mai;
+458;4;Upper A;Curl pupitre;Biceps;0 ou 1;0;56,3;10;7;394,1;12-mai;
+459;4;Upper A;Curl pupitre;Biceps;0 ou 1;0;50;10;8;400;12-mai;
+460;4;Upper A;Triceps maintien;Triceps;0 ou 1;0;68;10;11;748;12-mai;
+461;4;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;11;704;12-mai;
+462;4;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;10;640;12-mai;
+463;4;Leg;Presse ;Leg;1;1;320;8 à 10;8;2560;14-mai;
+464;4;Leg;Presse ;Leg;1;1;320;8 à 10;8;2560;14-mai;
+465;4;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;14-mai;
+466;4;Leg;Presse ;Leg;1;1;320;8 à 10;8;2560;14-mai;
+467;4;Leg;Squat machine;Leg;1;1;159;6 à 8;8;1272;14-mai;
+468;4;Leg;Squat machine;Leg;1;1;159;6 à 8;10;1590;14-mai;
+469;4;Leg;Squat machine;Leg;1;1;159;6 à 8;8;1272;14-mai;
+470;4;Leg;Squat machine;Leg;1;1;159;6 à 8;8;1272;14-mai;
+471;4;Leg;Extension cuisses;Leg;0;0;113;6 à 8;8;904;14-mai;
+472;4;Leg;Extension cuisses;Leg;0;0;107;6 à 8;7;749;14-mai;
+473;4;Leg;Extension cuisses;Leg;0;0;100;6 à 8;8;800;14-mai;
+474;4;Leg;Extension cuisses;Leg;0;0;93;6 à 8;8;744;14-mai;
+475;4;Leg;Triceps maintien;Triceps;0;0;77;8 à 10;8;616;14-mai;
+476;4;Leg;Triceps maintien;Triceps;0;0;73;8 à 10;10;730;14-mai;
+477;4;Leg;Triceps maintien;Triceps;0;0;68;8 à 10;10;680;14-mai;
+478;4;Upper B;Shoulder press;Epaules;1 ou 2;1;60;8 à 10;10;600;15-mai;
+479;4;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;10;550;15-mai;
+480;4;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;8;440;15-mai;
+481;4;Upper B;Shoulder press;Epaules;1 ou 2;1;50;8 à 10;8;400;15-mai;
+482;4;Upper B;Tractions ;Dos;0;0;0;AMRAP;18;0;15-mai;
+483;4;Upper B;Tractions ;Dos;0;0;0;AMRAP;12;0;15-mai;
+484;4;Upper B;Tractions ;Dos;0;0;0;AMRAP;8;0;15-mai;
+485;4;Upper B;Tractions ;Dos;0;0;0;AMRAP;7;0;15-mai;
+486;4;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;45;12 à 15;15;675;15-mai;
+487;4;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;45;12 à 15;14;630;15-mai;
+488;4;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;15;615;15-mai;
+489;4;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;15;615;15-mai;
+490;4;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;15;615;15-mai;
+491;4;Upper B;Oiseau;Dos + épaules;0 ou 1;0;100;12 à 15;15;1500;15-mai;
+492;4;Upper B;Oiseau;Dos + épaules;0 ou 1;0;100;12 à 15;12;1200;15-mai;
+493;4;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;13;1209;15-mai;
+494;4;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;12;1032;15-mai;
+495;4;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;15-mai;
+496;4;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;15-mai;
+497;4;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;15-mai;
+498;4;Upper B;Curl pupitre;Biceps;0;0;60,1;10;10;601;15-mai;
+499;4;Upper B;Curl pupitre;Biceps;0;0;60,1;10;10;601;15-mai;
+500;4;Upper B;Curl pupitre;Biceps;0;0;59;10;9;531;15-mai;
+501;4;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;34;0;15-mai;
+502;4;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;20;0;15-mai;
+503;4;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;14;0;15-mai;
+504;4;Upper B;Triceps maintien;Triceps;0 ou 1;0;64;10;11;704;15-mai;
+505;4;Upper B;Triceps maintien;Triceps;0 ou 1;0;59;10;10;590;15-mai;
+506;4;Upper B;Triceps maintien;Triceps;0 ou 1;0;54;10;11;594;15-mai;
+507;5;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;6;690;17-mai;
+508;5;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;6;690;17-mai;
+509;5;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;4;440;17-mai;
+510;5;Push ;Chest press;Pecs + épaules;2;2;100;5 à 6;6;600;17-mai;
+511;5;Push ;Shoulder press;Epaules;2;2;55;6 à 8;8;440;17-mai;
+512;5;Push ;Shoulder press;Epaules;2;2;55;6 à 8;8;440;17-mai;
+513;5;Push ;Shoulder press;Epaules;2;2;55;6 à 8;5;275;17-mai;
+514;5;Push ;Shoulder press;Epaules;2;2;45;6 à 8;8;360;17-mai;
+515;5;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;10;600;17-mai;
+516;5;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;7;420;17-mai;
+517;5;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;8;440;17-mai;
+518;5;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;50;8 à 10;9;450;17-mai;
+519;5;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;8;80;17-mai;
+520;5;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;8;80;17-mai;
+521;5;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;7,5;6 à 8;6;45;17-mai;
+522;5;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;5;25;17-mai;
+523;5;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;17-mai;
+524;5;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;17-mai;
+525;5;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;17-mai;
+526;5;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;15;112,5;17-mai;
+527;5;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;11;649;17-mai;
+528;5;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;11;649;17-mai;
+529;5;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;10;590;17-mai;
+530;5;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;11;594;17-mai;
+531;5;Push ;Pec deck;Pecs + épaules;0 ou 1;0;50;12;12;600;17-mai;
+532;5;Push ;Pec deck;Pecs + épaules;0 ou 1;0;50;12;10;500;17-mai;
+533;5;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;12;540;17-mai;
+534;5;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;10;450;17-mai;
+535;5;Pull;Tractions pronation lestées;Dos;1;1;12,5;5 à 6;6;75;18-mai;
+536;5;Pull;Tractions pronation lestées;Dos;1;1;12,5;5 à 6;5;62,5;18-mai;
+537;5;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;6;60;18-mai;
+538;5;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;5;50;18-mai;
+539;5;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;5;37,5;18-mai;
+540;5;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;8;640;18-mai;
+541;5;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;6;480;18-mai;
+542;5;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;7;525;18-mai;
+543;5;Pull;Tirage machine convergente;Dos;1 ou 2;2;70;6 à 8;8;560;18-mai;
+544;5;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;18-mai;
+545;5;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;7;17,5;18-mai;
+546;5;Pull;Tractions suppination lestées;Dos;1;0;0;6 à 8;6;0;18-mai;
+547;5;Pull;Tirage poitrine prise serrée;Dos;1;1;73;10;10;730;18-mai;
+548;5;Pull;Tirage poitrine prise serrée;Dos;1;1;66;10;10;660;18-mai;
+549;5;Pull;Tirage poitrine prise serrée;Dos;1;1;66;10;9;594;18-mai;
+550;5;Pull;Tirage poitrine prise large;Dos;1;1;61,3;10 à 12;12;735,6;18-mai;
+551;5;Pull;Tirage poitrine prise large;Dos;1;1;59;10 à 12;12;708;18-mai;
+552;5;Pull;Tirage poitrine prise large;Dos;1;1;59;10 à 12;10;590;18-mai;
+553;5;Pull;Face pull;Dos;0 ou 1;0;34,3;15;15;514,5;18-mai;
+554;5;Pull;Face pull;Dos;0 ou 1;0;34,3;15;15;514,5;18-mai;
+555;5;Pull;Face pull;Dos;0 ou 1;0;34,3;15;15;514,5;18-mai;
+556;5;Pull;Curl marteau;Biceps;1;1;59;8 à 10;9;531;18-mai;
+557;5;Pull;Curl marteau;Biceps;1;1;54;8 à 10;10;540;18-mai;
+558;5;Pull;Curl marteau;Biceps;1;1;54;8 à 10;10;540;18-mai;
+559;5;Pull;Curl marteau;Biceps;1;1;54;8 à 10;10;540;18-mai;
+560;5;Pull;Triceps maintien;Triceps;0;0;73;8 à 10;12;876;18-mai;
+561;5;Pull;Triceps maintien;Triceps;0;0;68;8 à 10;12;816;18-mai;
+562;5;Pull;Triceps maintien;Triceps;0;0;68;8 à 10;11;748;18-mai;
+563;5;Pull;Triceps maintien;Triceps;0;0;64;8 à 10;11;704;18-mai;
+564;5;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;20-mai;
+565;5;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;20-mai;
+566;5;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;20-mai;
+567;5;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;20-mai;
+568;5;Leg;Squat machine;Leg;1;1;164;6 à 8;8;1312;20-mai;
+569;5;Leg;Squat machine;Leg;1;1;164;6 à 8;8;1312;20-mai;
+570;5;Leg;Squat machine;Leg;1;1;164;6 à 8;8;1312;20-mai;
+571;5;Leg;Squat machine;Leg;1;1;164;6 à 8;8;1312;20-mai;
+572;5;Leg;Extension cuisses;Leg;0;0;113;6 à 8;9;1017;20-mai;
+573;5;Leg;Extension cuisses;Leg;0;0;107;6 à 8;8;856;20-mai;
+574;5;Leg;Extension cuisses;Leg;0;0;100;6 à 8;8;800;20-mai;
+575;5;Leg;Extension cuisses;Leg;0;0;93;6 à 8;8;744;20-mai;
+576;5;Leg;Triceps maintien;Triceps;0;0;77;8 à 10;11;847;20-mai;
+577;5;Leg;Triceps maintien;Triceps;0;0;73;8 à 10;12;876;20-mai;
+578;5;Leg;Triceps maintien;Triceps;0;0;68;8 à 10;11;748;20-mai;
+579;5;Upper A;Chest press incliné;Pecs + épaules;2;2;90;6 à 8;6;540;21-mai;
+580;5;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;6;510;21-mai;
+581;5;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;7;560;21-mai;
+582;5;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;5;400;21-mai;
+583;5;Upper A;Tirage machine convergente;Dos;1 ou 2;1;85;8 à 10;10;850;21-mai;
+584;5;Upper A;Tirage machine convergente;Dos;1 ou 2;1;85;8 à 10;8;680;21-mai;
+585;5;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;8;640;21-mai;
+586;5;Upper A;Tirage machine convergente;Dos;1 ou 2;1;75;8 à 10;8;600;21-mai;
+587;5;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;11;990;21-mai;
+588;5;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;8;720;21-mai;
+589;5;Upper A;Chest press  ;Pecs;1;1;80;8 à 10;8;640;21-mai;
+590;5;Upper A;Tirage poitrine prise large;Dos;1;5;79;10 à 12;11;869;21-mai;
+591;5;Upper A;Tirage poitrine prise large;Dos;1;1;75,5;10 à 12;11;830,5;21-mai;
+592;5;Upper A;Tirage poitrine prise large;Dos;1;1;73;10 à 12;10;730;21-mai;
+593;5;Upper A;Tirage poitrine prise large;Dos;1;1;68,3;10 à 12;10;683;21-mai;
+594;5;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;12;600;21-mai;
+595;5;Upper A;Pec deck;Pecs   ;0 ou 1;0;54;10 à 12;11;594;21-mai;
+596;5;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;10;500;21-mai;
+597;5;Upper A;Face pull;Dos;0 ou 1;0;41;12;12;492;21-mai;
+598;5;Upper A;Face pull;Dos;0 ou 1;0;45;12;12;540;21-mai;
+599;5;Upper A;Face pull;Dos;0 ou 1;0;45;12;12;540;21-mai;
+600;5;Upper A;Curl poulie;Biceps;0 ou 1;0;23;10;10;230;21-mai;
+601;5;Upper A;Curl poulie;Biceps;0 ou 1;0;20,3;10;10;203;21-mai;
+602;5;Upper A;Curl poulie;Biceps;0 ou 1;0;18;10;9;162;21-mai;
+603;5;Upper A;Triceps maintien;Triceps;0 ou 1;0;68;10;12;816;21-mai;
+604;5;Upper A;Triceps maintien;Triceps;0 ou 1;0;68;10;11;748;21-mai;
+605;5;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;10;640;21-mai;
+606;5;Upper B;Shoulder press;Epaules;1 ou 2;1;60;8 à 10;10;600;22-mai;
+607;5;Upper B;Shoulder press;Epaules;1 ou 2;1;60;8 à 10;8;480;22-mai;
+608;5;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;7;385;22-mai;
+609;5;Upper B;Shoulder press;Epaules;1 ou 2;1;50;8 à 10;8;400;22-mai;
+610;5;Upper B;Tractions ;Dos;0;0;0;AMRAP;18;0;22-mai;
+611;5;Upper B;Tractions ;Dos;0;0;0;AMRAP;10;0;22-mai;
+612;5;Upper B;Tractions ;Dos;0;0;0;AMRAP;7;0;22-mai;
+613;5;Upper B;Tractions ;Dos;0;0;0;AMRAP;7;0;22-mai;
+614;5;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;50;12 à 15;15;750;22-mai;
+615;5;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;50;12 à 15;13;650;22-mai;
+616;5;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;45;12 à 15;14;630;22-mai;
+617;5;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;45;12 à 15;13;585;22-mai;
+618;5;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;13;533;22-mai;
+619;5;Upper B;Oiseau;Dos + épaules;0 ou 1;0;100;12 à 15;14;1400;22-mai;
+620;5;Upper B;Oiseau;Dos + épaules;0 ou 1;0;100;12 à 15;11;1100;22-mai;
+621;5;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;12;1116;22-mai;
+622;5;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;12;1032;22-mai;
+623;5;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;22-mai;
+624;5;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;22-mai;
+625;5;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;22-mai;
+626;5;Upper B;Curl pupitre;Biceps;0;0;61,3;10;10;613;22-mai;
+627;5;Upper B;Curl pupitre;Biceps;0;0;61,3;10;8;490,4;22-mai;
+628;5;Upper B;Curl pupitre;Biceps;0;0;56,3;10;8;450,4;22-mai;
+629;5;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;32;0;22-mai;
+630;5;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;17;0;22-mai;
+631;5;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;12;0;22-mai;
+632;5;Upper B;Triceps maintien;Triceps;0 ou 1;0;64;10;11;704;22-mai;
+633;5;Upper B;Triceps maintien;Triceps;0 ou 1;0;59;10;9;531;22-mai;
+634;5;Upper B;Triceps maintien;Triceps;0 ou 1;0;54;10;11;594;22-mai;
+635;6;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;7;770;26-mai;
+636;6;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;6;660;26-mai;
+637;6;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;5;550;26-mai;
+638;6;Push ;Chest press;Pecs + épaules;2;2;100;5 à 6;6;600;26-mai;
+639;6;Push ;Shoulder press;Epaules;2;2;55;6 à 8;8;440;26-mai;
+640;6;Push ;Shoulder press;Epaules;2;2;55;6 à 8;8;440;26-mai;
+641;6;Push ;Shoulder press;Epaules;2;2;55;6 à 8;6;330;26-mai;
+642;6;Push ;Shoulder press;Epaules;2;2;50;6 à 8;6;300;26-mai;
+643;6;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;8;480;26-mai;
+644;6;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;7;385;26-mai;
+645;6;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;50;8 à 10;7;350;26-mai;
+646;6;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;50;8 à 10;6;300;26-mai;
+647;6;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;8;80;26-mai;
+648;6;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;5;50;26-mai;
+649;6;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;5;25;26-mai;
+650;6;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;0;6 à 8;5;0;26-mai;
+651;6;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;26-mai;
+652;6;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;26-mai;
+653;6;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;26-mai;
+654;6;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;15;112,5;26-mai;
+655;6;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;11;649;26-mai;
+656;6;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;9;531;26-mai;
+657;6;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;9;486;26-mai;
+658;6;Push ;Triceps maintien;Triceps;0 ou 1;0;50;10 à 12;11;550;26-mai;
+659;6;Push ;Pec deck;Pecs + épaules;0 ou 1;0;50;12;12;600;26-mai;
+660;6;Push ;Pec deck;Pecs + épaules;0 ou 1;0;50;12;9;450;26-mai;
+661;6;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;10;450;26-mai;
+662;6;Push ;Pec deck;Pecs + épaules;0 ou 1;0;40;12;12;480;26-mai;
+663;6;Pull;Tractions pronation lestées;Dos;1;1;12,5;5 à 6;6;75;27-mai;
+664;6;Pull;Tractions pronation lestées;Dos;1;1;12,5;5 à 6;6;75;27-mai;
+665;6;Pull;Tractions pronation lestées;Dos;1;1;12,5;5 à 6;4;50;27-mai;
+666;6;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;5;50;27-mai;
+667;6;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;4;30;27-mai;
+668;6;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;8;640;27-mai;
+669;6;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;7;560;27-mai;
+670;6;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;8;600;27-mai;
+671;6;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;7;525;27-mai;
+672;6;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;7;17,5;27-mai;
+673;6;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;6;15;27-mai;
+674;6;Pull;Tractions suppination lestées;Dos;1;0;0;6 à 8;6;0;27-mai;
+675;6;Pull;Tirage poitrine prise serrée;Dos;1;1;73;10;9;657;27-mai;
+676;6;Pull;Tirage poitrine prise serrée;Dos;1;1;66;10;10;660;27-mai;
+677;6;Pull;Tirage poitrine prise serrée;Dos;1;1;66;10;9;594;27-mai;
+678;6;Pull;Tirage poitrine prise large;Dos;1;1;61,3;10 à 12;12;735,6;27-mai;
+679;6;Pull;Tirage poitrine prise large;Dos;1;1;59;10 à 12;11;649;27-mai;
+680;6;Pull;Tirage poitrine prise large;Dos;1;1;59;10 à 12;10;590;27-mai;
+681;6;Pull;Face pull;Dos;0 ou 1;0;36;15;15;540;27-mai;
+682;6;Pull;Face pull;Dos;0 ou 1;0;34,3;15;15;514,5;27-mai;
+683;6;Pull;Face pull;Dos;0 ou 1;0;34,3;15;15;514,5;27-mai;
+684;6;Pull;Curl marteau;Biceps;1;1;59;8 à 10;4;236;27-mai;
+685;6;Pull;Curl marteau;Biceps;1;1;50;8 à 10;10;500;27-mai;
+686;6;Pull;Curl marteau;Biceps;1;1;50;8 à 10;10;500;27-mai;
+687;6;Pull;Curl marteau;Biceps;1;1;50;8 à 10;8;400;27-mai;
+688;6;Pull;Triceps maintien;Triceps;0;0;73;8 à 10;12;876;27-mai;
+689;6;Pull;Triceps maintien;Triceps;0;0;73;8 à 10;9;657;27-mai;
+690;6;Pull;Triceps maintien;Triceps;0;0;68;8 à 10;10;680;27-mai;
+691;6;Pull;Triceps maintien;Triceps;0;0;64;8 à 10;11;704;27-mai;
+692;6;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;28-mai;
+693;6;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;28-mai;
+694;6;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;28-mai;
+695;6;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;28-mai;
+696;6;Leg;Squat machine;Leg;1;1;169;6 à 8;8;1352;28-mai;
+697;6;Leg;Squat machine;Leg;1;1;169;6 à 8;8;1352;28-mai;
+698;6;Leg;Squat machine;Leg;1;1;169;6 à 8;8;1352;28-mai;
+699;6;Leg;Squat machine;Leg;1;1;169;6 à 8;8;1352;28-mai;
+700;6;Leg;Extension cuisses;Leg;0;0;113;6 à 8;9;1017;28-mai;
+701;6;Leg;Extension cuisses;Leg;0;0;107;6 à 8;8;856;28-mai;
+702;6;Leg;Extension cuisses;Leg;0;0;100;6 à 8;8;800;28-mai;
+703;6;Leg;Extension cuisses;Leg;0;0;93;6 à 8;8;744;28-mai;
+704;6;Leg;Triceps maintien;Triceps;0;0;77;8 à 10;10;770;28-mai;
+705;6;Leg;Triceps maintien;Triceps;0;0;73;8 à 10;12;876;28-mai;
+706;6;Leg;Triceps maintien;Triceps;0;0;64;8 à 10;12;768;28-mai;
+707;6;Upper A;Chest press incliné;Pecs + épaules;2;2;90;6 à 8;6;540;01-juin;
+708;6;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;6;510;01-juin;
+709;6;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;7;560;01-juin;
+710;6;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;5;400;01-juin;
+711;6;Upper A;Tirage machine convergente;Dos;1 ou 2;1;85;8 à 10;10;850;01-juin;
+712;6;Upper A;Tirage machine convergente;Dos;1 ou 2;1;85;8 à 10;8;680;01-juin;
+713;6;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;8;640;01-juin;
+714;6;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;8;640;01-juin;
+715;6;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;10;900;01-juin;
+716;6;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;6;540;01-juin;
+717;6;Upper A;Chest press  ;Pecs;1;1;80;8 à 10;8;640;01-juin;
+718;6;Upper A;Tirage poitrine prise large;Dos;1;5;79;10 à 12;12;948;01-juin;
+719;6;Upper A;Tirage poitrine prise large;Dos;1;1;79;10 à 12;9;711;01-juin;
+720;6;Upper A;Tirage poitrine prise large;Dos;1;1;73;10 à 12;10;730;01-juin;
+721;6;Upper A;Tirage poitrine prise large;Dos;1;1;68,3;10 à 12;10;683;01-juin;
+722;6;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;12;600;01-juin;
+723;6;Upper A;Pec deck;Pecs   ;0 ou 1;0;54;10 à 12;11;594;01-juin;
+724;6;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;10;500;01-juin;
+725;6;Upper A;Face pull;Dos;0 ou 1;0;41;12;12;492;01-juin;
+726;6;Upper A;Face pull;Dos;0 ou 1;0;45;12;12;540;01-juin;
+727;6;Upper A;Face pull;Dos;0 ou 1;0;45;12;12;540;01-juin;
+728;6;Upper A;Curl poulie;Biceps;0 ou 1;0;23;10;10;230;01-juin;
+729;6;Upper A;Curl poulie;Biceps;0 ou 1;0;20,3;10;10;203;01-juin;
+730;6;Upper A;Curl poulie;Biceps;0 ou 1;0;18;10;9;162;01-juin;
+731;6;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;10;640;01-juin;
+732;6;Upper A;Triceps maintien;Triceps;0 ou 1;0;59;10;9;531;01-juin;
+733;6;Upper A;Triceps maintien;Triceps;0 ou 1;0;54;10;11;594;03-juin;
+734;7;Pull;Tractions pronation lestées;Dos;1;1;13,75;5 à 6;6;82,5;03-juin;
+735;7;Pull;Tractions pronation lestées;Dos;1;1;13,75;5 à 6;6;82,5;03-juin;
+736;7;Pull;Tractions pronation lestées;Dos;1;1;12,5;5 à 6;5;62,5;03-juin;
+737;7;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;5;50;03-juin;
+738;7;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;6;45;03-juin;
+739;7;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;8;640;03-juin;
+740;7;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;7;560;03-juin;
+741;7;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;8;600;03-juin;
+742;7;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;7;525;03-juin;
+743;7;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;03-juin;
+744;7;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;03-juin;
+745;7;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;6;15;03-juin;
+746;7;Pull;Tirage poitrine prise serrée;Dos;1;1;73;10;10;730;03-juin;
+747;7;Pull;Tirage poitrine prise serrée;Dos;1;1;68,3;10;10;683;03-juin;
+748;7;Pull;Tirage poitrine prise serrée;Dos;1;1;68,3;10;10;683;03-juin;
+749;7;Pull;Tirage poitrine prise large;Dos;1;1;61,3;10 à 12;12;735,6;03-juin;
+750;7;Pull;Tirage poitrine prise large;Dos;1;1;59;10 à 12;12;708;03-juin;
+751;7;Pull;Tirage poitrine prise large;Dos;1;1;59;10 à 12;11;649;03-juin;
+752;7;Pull;Face pull;Dos;0 ou 1;0;36;15;15;540;03-juin;
+753;7;Pull;Face pull;Dos;0 ou 1;0;34,3;15;15;514,5;03-juin;
+754;7;Pull;Face pull;Dos;0 ou 1;0;34,3;15;15;514,5;03-juin;
+755;7;Pull;Curl marteau;Biceps;1;1;59;8 à 10;4;236;03-juin;
+756;7;Pull;Curl marteau;Biceps;1;1;50;8 à 10;10;500;03-juin;
+757;7;Pull;Curl marteau;Biceps;1;1;50;8 à 10;10;500;03-juin;
+758;7;Pull;Curl marteau;Biceps;1;1;50;8 à 10;8;400;03-juin;
+759;7;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;8;880;04-juin;
+760;7;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;5;550;04-juin;
+761;7;Push ;Chest press;Pecs + épaules;2;2;100;5 à 6;6;600;04-juin;
+762;7;Push ;Chest press;Pecs + épaules;2;2;100;5 à 6;5;500;04-juin;
+763;7;Push ;Shoulder press;Epaules;2;2;55;6 à 8;8;440;04-juin;
+764;7;Push ;Shoulder press;Epaules;2;2;55;6 à 8;7;385;04-juin;
+765;7;Push ;Shoulder press;Epaules;2;2;50;6 à 8;7;350;04-juin;
+766;7;Push ;Shoulder press;Epaules;2;2;50;6 à 8;6;300;04-juin;
+767;7;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;8;480;04-juin;
+768;7;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;8;440;04-juin;
+769;7;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;50;8 à 10;7;350;04-juin;
+770;7;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;50;8 à 10;7;350;04-juin;
+771;7;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;8;80;04-juin;
+772;7;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;6;60;04-juin;
+773;7;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;5;25;04-juin;
+774;7;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;0;6 à 8;7;0;04-juin;
+775;7;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;04-juin;
+776;7;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;04-juin;
+777;7;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;04-juin;
+778;7;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;15;112,5;04-juin;
+779;7;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;12;708;04-juin;
+780;7;Push ;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;9;576;04-juin;
+781;7;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;11;649;04-juin;
+782;7;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;9;531;04-juin;
+783;7;Push ;Pec deck;Pecs + épaules;0 ou 1;0;50;12;12;600;04-juin;
+784;7;Push ;Pec deck;Pecs + épaules;0 ou 1;0;50;12;10;500;04-juin;
+785;7;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;11;495;04-juin;
+786;7;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;9;405;04-juin;
+787;7;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;8;680;07-juin;
+788;7;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;8;680;07-juin;
+789;7;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;6;510;07-juin;
+790;7;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;7;560;07-juin;
+791;7;Upper A;Tirage machine convergente;Dos;1 ou 2;1;90;8 à 10;10;900;07-juin;
+792;7;Upper A;Tirage machine convergente;Dos;1 ou 2;1;90;8 à 10;7;630;07-juin;
+793;7;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;9;720;07-juin;
+794;7;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;8;640;07-juin;
+795;7;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;12;1080;07-juin;
+796;7;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;8;720;07-juin;
+797;7;Upper A;Chest press  ;Pecs;1;1;80;8 à 10;9;720;07-juin;
+798;7;Upper A;Tirage poitrine prise large;Dos;1;5;79;10 à 12;12;948;07-juin;
+799;7;Upper A;Tirage poitrine prise large;Dos;1;1;79;10 à 12;10;790;07-juin;
+800;7;Upper A;Tirage poitrine prise large;Dos;1;1;73;10 à 12;12;876;07-juin;
+801;7;Upper A;Tirage poitrine prise large;Dos;1;1;73;10 à 12;9;657;07-juin;
+802;7;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;12;600;07-juin;
+803;7;Upper A;Pec deck;Pecs   ;0 ou 1;0;54;10 à 12;10;540;07-juin;
+804;7;Upper A;Pec deck;Pecs   ;0 ou 1;0;45;10 à 12;11;495;07-juin;
+805;7;Upper A;Face pull;Dos;0 ou 1;0;41;12;12;492;07-juin;
+806;7;Upper A;Face pull;Dos;0 ou 1;0;45;12;12;540;07-juin;
+807;7;Upper A;Face pull;Dos;0 ou 1;0;45;12;12;540;07-juin;
+808;7;Upper A;Curl poulie;Biceps;0 ou 1;0;23;10;10;230;07-juin;
+809;7;Upper A;Curl poulie;Biceps;0 ou 1;0;20,3;10;10;203;07-juin;
+810;7;Upper A;Curl poulie;Biceps;0 ou 1;0;18;10;9;162;07-juin;
+811;7;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;10;640;07-juin;
+812;7;Upper A;Triceps maintien;Triceps;0 ou 1;0;59;10;9;531;07-juin;
+813;7;Upper A;Triceps maintien;Triceps;0 ou 1;0;54;10;11;594;07-juin;
+814;7;Upper B;Shoulder press;Epaules;1 ou 2;1;60;8 à 10;10;600;08-juin;
+815;7;Upper B;Shoulder press;Epaules;1 ou 2;1;60;8 à 10;8;480;08-juin;
+816;7;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;7;385;08-juin;
+817;7;Upper B;Shoulder press;Epaules;1 ou 2;1;50;8 à 10;8;400;08-juin;
+818;7;Upper B;Tractions ;Dos;0;0;0;AMRAP;19;0;08-juin;
+819;7;Upper B;Tractions ;Dos;0;0;0;AMRAP;12;0;08-juin;
+820;7;Upper B;Tractions ;Dos;0;0;0;AMRAP;8;0;08-juin;
+821;7;Upper B;Tractions ;Dos;0;0;0;AMRAP;7;0;08-juin;
+822;7;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;50;12 à 15;15;750;08-juin;
+823;7;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;50;12 à 15;13;650;08-juin;
+824;7;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;45;12 à 15;14;630;08-juin;
+825;7;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;45;12 à 15;13;585;08-juin;
+826;7;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;13;533;08-juin;
+827;7;Upper B;Oiseau;Dos + épaules;0 ou 1;0;100;12 à 15;14;1400;08-juin;
+828;7;Upper B;Oiseau;Dos + épaules;0 ou 1;0;100;12 à 15;10;1000;08-juin;
+829;7;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;10;930;08-juin;
+830;7;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;11;946;08-juin;
+831;7;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;08-juin;
+832;7;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;08-juin;
+833;7;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;08-juin;
+834;7;Upper B;Curl pupitre;Biceps;0;0;60;10;10;600;08-juin;
+835;7;Upper B;Curl pupitre;Biceps;0;0;60;10;8;480;08-juin;
+836;7;Upper B;Curl pupitre;Biceps;0;0;54;10;8;432;08-juin;
+837;7;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;25;0;08-juin;
+838;7;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;12;0;08-juin;
+839;7;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;8;0;08-juin;
+840;7;Upper B;Triceps maintien;Triceps;0 ou 1;0;64;10;10;640;08-juin;
+841;7;Upper B;Triceps maintien;Triceps;0 ou 1;0;59;10;9;531;08-juin;
+842;7;Upper B;Triceps maintien;Triceps;0 ou 1;0;54;10;11;594;08-juin;
+843;8;Pull;Tractions pronation lestées;Dos;1;1;15;5 à 6;6;90;10-juin;
+844;8;Pull;Tractions pronation lestées;Dos;1;1;15;5 à 6;5;75;10-juin;
+845;8;Pull;Tractions pronation lestées;Dos;1;1;12,5;5 à 6;5;62,5;10-juin;
+846;8;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;6;60;10-juin;
+847;8;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;6;45;10-juin;
+848;8;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;8;640;10-juin;
+849;8;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;8;640;10-juin;
+850;8;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;7;560;10-juin;
+851;8;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;7;525;10-juin;
+852;8;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;10-juin;
+853;8;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;10-juin;
+854;8;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;7;17,5;10-juin;
+855;8;Pull;Tirage poitrine prise serrée;Dos;1;1;73;10;10;730;10-juin;
+856;8;Pull;Tirage poitrine prise serrée;Dos;1;1;69,4;10;10;694;10-juin;
+857;8;Pull;Tirage poitrine prise serrée;Dos;1;1;66;10;10;660;10-juin;
+858;8;Pull;Tirage poitrine prise large;Dos;1;1;61,3;10 à 12;12;735,6;10-juin;
+859;8;Pull;Tirage poitrine prise large;Dos;1;1;59;10 à 12;12;708;10-juin;
+860;8;Pull;Tirage poitrine prise large;Dos;1;1;59;10 à 12;11;649;10-juin;
+861;8;Pull;Face pull;Dos;0 ou 1;0;36;15;15;540;10-juin;
+862;8;Pull;Face pull;Dos;0 ou 1;0;34,3;15;15;514,5;10-juin;
+863;8;Pull;Face pull;Dos;0 ou 1;0;34,3;15;15;514,5;10-juin;
+864;8;Pull;Curl marteau;Biceps;1;1;59;8 à 10;4;236;10-juin;
+865;8;Pull;Curl marteau;Biceps;1;1;50;8 à 10;10;500;10-juin;
+866;8;Pull;Curl marteau;Biceps;1;1;50;8 à 10;10;500;10-juin;
+867;8;Pull;Curl marteau;Biceps;1;1;50;8 à 10;8;400;10-juin;
+868;8;Pull;Triceps maintien;Triceps;0 ou 1;0;73;10 à 12;12;876;10-juin;
+869;8;Pull;Triceps maintien;Triceps;0 ou 1;0;73;10 à 12;9;657;10-juin;
+870;8;Pull;Triceps maintien;Triceps;0 ou 1;0;68;10 à 12;10;680;10-juin;
+871;8;Pull;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;11;704;10-juin;
+872;8;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;8;880;12-juin;
+873;8;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;6;660;12-juin;
+874;8;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;5;550;12-juin;
+875;8;Push ;Chest press;Pecs + épaules;2;2;100;5 à 6;6;600;12-juin;
+876;8;Push ;Shoulder press;Epaules;2;2;55;6 à 8;8;440;12-juin;
+877;8;Push ;Shoulder press;Epaules;2;2;55;6 à 8;8;440;12-juin;
+878;8;Push ;Shoulder press;Epaules;2;2;55;6 à 8;6;330;12-juin;
+879;8;Push ;Shoulder press;Epaules;2;2;50;6 à 8;7;350;12-juin;
+880;8;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;10;600;12-juin;
+881;8;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;8;480;12-juin;
+882;8;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;8;440;12-juin;
+883;8;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;50;8 à 10;8;400;12-juin;
+884;8;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;8;80;12-juin;
+885;8;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;6;60;12-juin;
+886;8;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;5;25;12-juin;
+887;8;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;0;6 à 8;7;0;12-juin;
+888;8;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;12-juin;
+889;8;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;12-juin;
+890;8;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;12-juin;
+891;8;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;15;112,5;12-juin;
+892;8;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;12;708;12-juin;
+893;8;Push ;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;9;576;12-juin;
+894;8;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;10;590;12-juin;
+895;8;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;11;594;12-juin;
+896;8;Push ;Pec deck;Pecs + épaules;0 ou 1;0;50;12;5;250;12-juin;
+897;8;Push ;Pec deck;Pecs + épaules;0 ou 1;0;40;12;9;360;12-juin;
+898;8;Push ;Pec deck;Pecs + épaules;0 ou 1;0;36;12;9;324;12-juin;
+899;8;Push ;Pec deck;Pecs + épaules;0 ou 1;0;32;12;10;320;12-juin;
+900;8;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;14-juin;
+901;8;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;14-juin;
+902;8;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;14-juin;
+903;8;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;14-juin;
+904;8;Leg;Squat machine;Leg;1;1;169;6 à 8;8;1352;14-juin;
+905;8;Leg;Squat machine;Leg;1;1;169;6 à 8;8;1352;14-juin;
+906;8;Leg;Squat machine;Leg;1;1;169;6 à 8;8;1352;14-juin;
+907;8;Leg;Squat machine;Leg;1;1;169;6 à 8;8;1352;14-juin;
+908;8;Leg;Extension cuisses;Leg;0;0;113;6 à 8;7;791;14-juin;
+909;8;Leg;Extension cuisses;Leg;0;0;107;6 à 8;5;535;14-juin;
+910;8;Leg;Extension cuisses;Leg;0;0;93;6 à 8;8;744;14-juin;
+911;8;Leg;Extension cuisses;Leg;0;0;93;6 à 8;8;744;14-juin;
+912;8;Leg;Triceps maintien;Triceps;0;0;77;8 à 10;11;847;14-juin;
+913;8;Leg;Triceps maintien;Triceps;0;0;73;8 à 10;11;803;14-juin;
+914;8;Leg;Triceps maintien;Triceps;0;0;68;8 à 10;12;816;14-juin;
+915;8;Upper A;Chest press incliné;Pecs + épaules;2;2;90;6 à 8;6;540;15-juin;
+916;8;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;8;680;15-juin;
+917;8;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;6;510;15-juin;
+918;8;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;7;560;15-juin;
+919;8;Upper A;Tirage machine convergente;Dos;1 ou 2;1;90;8 à 10;10;900;15-juin;
+920;8;Upper A;Tirage machine convergente;Dos;1 ou 2;1;90;8 à 10;7;630;15-juin;
+921;8;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;7;560;15-juin;
+922;8;Upper A;Tirage machine convergente;Dos;1 ou 2;1;75;8 à 10;8;600;15-juin;
+923;8;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;12;1080;15-juin;
+924;8;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;8;720;15-juin;
+925;8;Upper A;Chest press  ;Pecs;1;1;80;8 à 10;8;640;15-juin;
+926;8;Upper A;Tirage poitrine prise large;Dos;1;5;81,3;10 à 12;12;975,6;15-juin;
+927;8;Upper A;Tirage poitrine prise large;Dos;1;1;79;10 à 12;10;790;15-juin;
+928;8;Upper A;Tirage poitrine prise large;Dos;1;1;75,5;10 à 12;10;755;15-juin;
+929;8;Upper A;Tirage poitrine prise large;Dos;1;1;73;10 à 12;9;657;15-juin;
+930;8;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;12;600;15-juin;
+931;8;Upper A;Pec deck;Pecs   ;0 ou 1;0;54;10 à 12;11;594;15-juin;
+932;8;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;8;400;15-juin;
+933;8;Upper A;Face pull;Dos;0 ou 1;0;59;12;15;885;15-juin;
+934;8;Upper A;Face pull;Dos;0 ou 1;0;68;12;15;1020;15-juin;
+935;8;Upper A;Face pull;Dos;0 ou 1;0;77;12;15;1155;15-juin;
+936;8;Upper A;Curl poulie;Biceps;0 ou 1;0;23;10;10;230;15-juin;
+937;8;Upper A;Curl poulie;Biceps;0 ou 1;0;23;10;8;184;15-juin;
+938;8;Upper A;Curl poulie;Biceps;0 ou 1;0;18;10;9;162;15-juin;
+939;8;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;12;768;15-juin;
+940;8;Upper A;Triceps maintien;Triceps;0 ou 1;0;68;10;11;748;15-juin;
+941;8;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;10;640;15-juin;
+942;8;Upper B;Shoulder press;Epaules;1 ou 2;1;60;8 à 10;10;600;16-juin;
+943;8;Upper B;Shoulder press;Epaules;1 ou 2;1;60;8 à 10;10;600;16-juin;
+944;8;Upper B;Shoulder press;Epaules;1 ou 2;1;60;8 à 10;8;480;16-juin;
+945;8;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;8;440;16-juin;
+946;8;Upper B;Tractions ;Dos;0;0;0;AMRAP;18;0;16-juin;
+947;8;Upper B;Tractions ;Dos;0;0;0;AMRAP;11;0;16-juin;
+948;8;Upper B;Tractions ;Dos;0;0;0;AMRAP;9;0;16-juin;
+949;8;Upper B;Tractions ;Dos;0;0;0;AMRAP;6;0;16-juin;
+950;8;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;53,4;12 à 15;14;747,6;16-juin;
+951;8;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;50;12 à 15;14;700;16-juin;
+952;8;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;45;12 à 15;13;585;16-juin;
+953;8;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;14;574;16-juin;
+954;8;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;13;533;16-juin;
+955;8;Upper B;Oiseau;Dos + épaules;0 ou 1;0;100;12 à 15;14;1400;16-juin;
+956;8;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;11;1023;16-juin;
+957;8;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;14;1204;16-juin;
+958;8;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;11;946;16-juin;
+959;8;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;16-juin;
+960;8;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;16-juin;
+961;8;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;16-juin;
+962;8;Upper B;Curl pupitre;Biceps;0;0;60;10;10;600;16-juin;
+963;8;Upper B;Curl pupitre;Biceps;0;0;60;10;8;480;16-juin;
+964;8;Upper B;Curl pupitre;Biceps;0;0;54;10;7;378;16-juin;
+965;8;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;25;0;16-juin;
+966;8;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;13;0;16-juin;
+967;8;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;10;0;16-juin;
+968;8;Upper B;Triceps maintien;Triceps;0 ou 1;0;64;10;12;768;16-juin;
+969;8;Upper B;Triceps maintien;Triceps;0 ou 1;0;59;10;10;590;16-juin;
+970;8;Upper B;Triceps maintien;Triceps;0 ou 1;0;54;10;10;540;16-juin;
+971;9;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;10;1100;18-juin;
+972;9;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;6;690;18-juin;
+973;9;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;5;575;18-juin;
+974;9;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;6;660;18-juin;
+975;9;Push ;Shoulder press;Epaules;2;2;57,5;6 à 8;7;402,5;18-juin;
+976;9;Push ;Shoulder press;Epaules;2;2;57,5;6 à 8;6;345;18-juin;
+977;9;Push ;Shoulder press;Epaules;2;2;55;6 à 8;6;330;18-juin;
+978;9;Push ;Shoulder press;Epaules;2;2;50;6 à 8;8;400;18-juin;
+979;9;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;62,5;8 à 10;9;562,5;18-juin;
+980;9;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;9;540;18-juin;
+981;9;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;9;495;18-juin;
+982;9;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;8;440;18-juin;
+983;9;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;8;80;18-juin;
+984;9;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;6;60;18-juin;
+985;9;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;5;25;18-juin;
+986;9;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;0;6 à 8;7;0;18-juin;
+987;9;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;18-juin;
+988;9;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;18-juin;
+989;9;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;18-juin;
+990;9;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;15;112,5;18-juin;
+991;9;Push ;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;10;640;18-juin;
+992;9;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;12;708;18-juin;
+993;9;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;10;590;18-juin;
+994;9;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;10;540;18-juin;
+995;9;Push ;Pec deck;Pecs + épaules;0 ou 1;0;50;12;5;250;18-juin;
+996;9;Push ;Pec deck;Pecs + épaules;0 ou 1;0;40;12;9;360;18-juin;
+997;9;Push ;Pec deck;Pecs + épaules;0 ou 1;0;36;12;9;324;18-juin;
+998;9;Push ;Pec deck;Pecs + épaules;0 ou 1;0;32;12;11;352;18-juin;
+999;9;Pull;Tractions pronation lestées;Dos;1;1;15;5 à 6;6;90;19-juin;
+1000;9;Pull;Tractions pronation lestées;Dos;1;1;15;5 à 6;5;75;19-juin;
+1001;9;Pull;Tractions pronation lestées;Dos;1;1;12,5;5 à 6;5;62,5;19-juin;
+1002;9;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;6;60;19-juin;
+1003;9;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;6;45;19-juin;
+1004;9;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;10;800;19-juin;
+1005;9;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;8;640;19-juin;
+1006;9;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;6;480;19-juin;
+1007;9;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;8;600;19-juin;
+1008;9;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;19-juin;
+1009;9;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;19-juin;
+1010;9;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;7;17,5;19-juin;
+1011;9;Pull;Tirage poitrine prise serrée;Dos;1;1;73;10;10;730;19-juin;
+1012;9;Pull;Tirage poitrine prise serrée;Dos;1;1;71,6;10;10;716;19-juin;
+1013;9;Pull;Tirage poitrine prise serrée;Dos;1;1;68,5;10;10;685;19-juin;
+1014;9;Pull;Tirage poitrine prise large;Dos;1;1;63,6;10 à 12;12;763,2;19-juin;
+1015;9;Pull;Tirage poitrine prise large;Dos;1;1;63,6;10 à 12;11;699,6;19-juin;
+1016;9;Pull;Tirage poitrine prise large;Dos;1;1;61,3;10 à 12;11;674,3;19-juin;
+1017;9;Pull;Face pull;Dos;0 ou 1;0;68;15;15;1020;19-juin;
+1018;9;Pull;Face pull;Dos;0 ou 1;0;73;15;15;1095;19-juin;
+1019;9;Pull;Face pull;Dos;0 ou 1;0;73;15;15;1095;19-juin;
+1020;9;Pull;Curl marteau;Biceps;1;1;59;8 à 10;9;531;19-juin;
+1021;9;Pull;Curl marteau;Biceps;1;1;54;8 à 10;9;486;19-juin;
+1022;9;Pull;Curl marteau;Biceps;1;1;50;8 à 10;11;550;19-juin;
+1023;9;Pull;Curl marteau;Biceps;1;1;50;8 à 10;10;500;19-juin;
+1024;9;Pull;Triceps maintien;Triceps;0 ou 1;0;77;10 à 12;8;616;19-juin;
+1025;9;Pull;Triceps maintien;Triceps;0 ou 1;0;73;10 à 12;9;657;19-juin;
+1026;9;Pull;Triceps maintien;Triceps;0 ou 1;0;68;10 à 12;10;680;19-juin;
+1027;9;Pull;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;10;640;19-juin;
+1028;9;Upper A;Chest press incliné;Pecs + épaules;2;2;90;6 à 8;8;720;23-juin;
+1029;9;Upper A;Chest press incliné;Pecs + épaules;2;2;90;6 à 8;5;450;23-juin;
+1030;9;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;6;510;23-juin;
+1031;9;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;7;560;23-juin;
+1032;9;Upper A;Tirage machine convergente;Dos;1 ou 2;1;90;8 à 10;10;900;23-juin;
+1033;9;Upper A;Tirage machine convergente;Dos;1 ou 2;1;90;8 à 10;7;630;23-juin;
+1034;9;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;8;640;23-juin;
+1035;9;Upper A;Tirage machine convergente;Dos;1 ou 2;1;75;8 à 10;9;675;23-juin;
+1036;9;Upper A;Chest press  ;Pecs;1;1;95;8 à 10;11;1045;23-juin;
+1037;9;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;8;720;23-juin;
+1038;9;Upper A;Chest press  ;Pecs;1;1;80;8 à 10;9;720;23-juin;
+1039;9;Upper A;Tirage poitrine prise large;Dos;1;5;83,6;10 à 12;10;836;23-juin;
+1040;9;Upper A;Tirage poitrine prise large;Dos;1;1;79;10 à 12;10;790;23-juin;
+1041;9;Upper A;Tirage poitrine prise large;Dos;1;1;75,5;10 à 12;9;679,5;23-juin;
+1042;9;Upper A;Tirage poitrine prise large;Dos;1;1;70,6;10 à 12;10;706;23-juin;
+1043;9;Upper A;Pec deck;Pecs   ;0 ou 1;0;54;10 à 12;12;648;23-juin;
+1044;9;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;10;500;23-juin;
+1045;9;Upper A;Pec deck;Pecs   ;0 ou 1;0;45;10 à 12;9;405;23-juin;
+1046;9;Upper A;Face pull;Dos;0 ou 1;0;77;12;15;1155;23-juin;
+1047;9;Upper A;Face pull;Dos;0 ou 1;0;82;12;15;1230;23-juin;
+1048;9;Upper A;Face pull;Dos;0 ou 1;0;82;12;15;1230;23-juin;
+1049;9;Upper A;Curl poulie;Biceps;0 ou 1;0;23;10;10;230;23-juin;
+1050;9;Upper A;Curl poulie;Biceps;0 ou 1;0;23;10;9;207;23-juin;
+1051;9;Upper A;Curl poulie;Biceps;0 ou 1;0;18;10;10;180;23-juin;
+1052;9;Upper A;Triceps maintien;Triceps;0 ou 1;0;68;10;12;816;23-juin;
+1053;9;Upper A;Triceps maintien;Triceps;0 ou 1;0;73;10;8;584;23-juin;
+1054;9;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;10;640;23-juin;
+1055;10;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;8;920;25-juin;
+1056;10;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;6;690;25-juin;
+1057;10;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;5;575;25-juin;
+1058;10;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;5;550;25-juin;
+1059;10;Push ;Shoulder press;Epaules;2;2;57,5;6 à 8;8;460;25-juin;
+1060;10;Push ;Shoulder press;Epaules;2;2;57,5;6 à 8;6;345;25-juin;
+1061;10;Push ;Shoulder press;Epaules;2;2;55;6 à 8;6;330;25-juin;
+1062;10;Push ;Shoulder press;Epaules;2;2;50;6 à 8;7;350;25-juin;
+1063;10;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;62,5;8 à 10;9;562,5;25-juin;
+1064;10;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;9;540;25-juin;
+1065;10;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;7;385;25-juin;
+1066;10;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;50;8 à 10;8;400;25-juin;
+1067;10;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;8;80;25-juin;
+1068;10;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;6;60;25-juin;
+1069;10;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;5;25;25-juin;
+1070;10;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;0;6 à 8;7;0;25-juin;
+1071;10;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;25-juin;
+1072;10;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;25-juin;
+1073;10;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;25-juin;
+1074;10;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;15;112,5;25-juin;
+1075;10;Push ;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;10;640;25-juin;
+1076;10;Push ;Triceps maintien;Triceps;0 ou 1;0;61,3;10 à 12;9;551,7;25-juin;
+1077;10;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;8;472;25-juin;
+1078;10;Push ;Triceps maintien;Triceps;0 ou 1;0;50;10 à 12;9;450;25-juin;
+1079;10;Push ;Pec deck;Pecs + épaules;0 ou 1;0;40;12;12;480;25-juin;
+1080;10;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;11;495;25-juin;
+1081;10;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;10;450;25-juin;
+1082;10;Push ;Pec deck;Pecs + épaules;0 ou 1;0;40;12;10;400;25-juin;
+1083;10;Leg;Presse ;Leg;1;1;320;8 à 10;8;2560;26-juin;
+1084;10;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;26-juin;
+1085;10;Leg;Presse ;Leg;1;1;320;8 à 10;8;2560;26-juin;
+1086;10;Leg;Presse ;Leg;1;1;320;8 à 10;8;2560;26-juin;
+1087;10;Leg;Squat machine;Leg;1;1;169;6 à 8;8;1352;26-juin;
+1088;10;Leg;Squat machine;Leg;1;1;164;6 à 8;8;1312;26-juin;
+1089;10;Leg;Squat machine;Leg;1;1;164;6 à 8;8;1312;26-juin;
+1090;10;Leg;Squat machine;Leg;1;1;164;6 à 8;8;1312;26-juin;
+1091;10;Leg;Extension cuisses;Leg;0;0;107;6 à 8;8;856;26-juin;
+1092;10;Leg;Extension cuisses;Leg;0;0;100;6 à 8;7;700;26-juin;
+1093;10;Leg;Extension cuisses;Leg;0;0;93;6 à 8;8;744;26-juin;
+1094;10;Leg;Extension cuisses;Leg;0;0;93;6 à 8;7;651;26-juin;
+1095;10;Leg;Triceps maintien;Triceps;0;0;77;8 à 10;11;847;26-juin;
+1096;10;Leg;Triceps maintien;Triceps;0;0;73;8 à 10;8;584;26-juin;
+1097;10;Leg;Triceps maintien;Triceps;0;0;64;8 à 10;10;640;26-juin;
+1098;10;Pull;Tractions pronation lestées;Dos;1;1;15;5 à 6;6;90;27-juin;
+1099;10;Pull;Tractions pronation lestées;Dos;1;1;15;5 à 6;6;90;27-juin;
+1100;10;Pull;Tractions pronation lestées;Dos;1;1;12,5;5 à 6;6;75;27-juin;
+1101;10;Pull;Tractions pronation lestées;Dos;1;1;12,5;5 à 6;5;62,5;27-juin;
+1102;10;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;5;50;27-juin;
+1103;10;Pull;Tirage machine convergente;Dos;1 ou 2;2;85;6 à 8;8;680;27-juin;
+1104;10;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;8;640;27-juin;
+1105;10;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;6;480;27-juin;
+1106;10;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;8;600;27-juin;
+1107;10;Pull;Tractions suppination lestées;Dos;1;0;5;6 à 8;7;35;27-juin;
+1108;10;Pull;Tractions suppination lestées;Dos;1;0;5;6 à 8;5;25;27-juin;
+1109;10;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;5;12,5;27-juin;
+1110;10;Pull;Tirage poitrine prise serrée;Dos;1;1;75,5;10;10;755;27-juin;
+1111;10;Pull;Tirage poitrine prise serrée;Dos;1;1;73;10;10;730;27-juin;
+1112;10;Pull;Tirage poitrine prise serrée;Dos;1;1;71,6;10;8;572,8;27-juin;
+1113;10;Pull;Tirage poitrine prise large;Dos;1;1;66;10 à 12;10;660;27-juin;
+1114;10;Pull;Tirage poitrine prise large;Dos;1;1;63,6;10 à 12;11;699,6;27-juin;
+1115;10;Pull;Tirage poitrine prise large;Dos;1;1;61,3;10 à 12;10;613;27-juin;
+1116;10;Pull;Face pull;Dos;0 ou 1;0;68;15;15;1020;27-juin;
+1117;10;Pull;Face pull;Dos;0 ou 1;0;73;15;15;1095;27-juin;
+1118;10;Pull;Face pull;Dos;0 ou 1;0;73;15;15;1095;27-juin;
+1119;10;Pull;Curl marteau;Biceps;1;1;59;8 à 10;9;531;27-juin;
+1120;10;Pull;Curl marteau;Biceps;1;1;54;8 à 10;10;540;27-juin;
+1121;10;Pull;Curl marteau;Biceps;1;1;50;8 à 10;11;550;27-juin;
+1122;10;Pull;Curl marteau;Biceps;1;1;50;8 à 10;10;500;27-juin;
+1123;10;Pull;Triceps maintien;Triceps;0 ou 1;0;77;10 à 12;9;693;27-juin;
+1124;10;Pull;Triceps maintien;Triceps;0 ou 1;0;73;10 à 12;9;657;27-juin;
+1125;10;Pull;Triceps maintien;Triceps;0 ou 1;0;68;10 à 12;11;748;27-juin;
+1126;10;Pull;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;11;704;27-juin;
+1127;10;Upper A;Chest press incliné;Pecs + épaules;2;2;90;6 à 8;7;630;29-juin;
+1128;10;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;7;595;29-juin;
+1129;10;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;6;510;29-juin;
+1130;10;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;6;480;29-juin;
+1131;10;Upper A;Tirage machine convergente;Dos;1 ou 2;1;90;8 à 10;10;900;29-juin;
+1132;10;Upper A;Tirage machine convergente;Dos;1 ou 2;1;90;8 à 10;7;630;29-juin;
+1133;10;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;9;720;29-juin;
+1134;10;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;7;560;29-juin;
+1135;10;Upper A;Chest press  ;Pecs;1;1;100;8 à 10;10;1000;29-juin;
+1136;10;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;8;720;29-juin;
+1137;10;Upper A;Chest press  ;Pecs;1;1;80;8 à 10;8;640;29-juin;
+1138;10;Upper A;Tirage poitrine prise large;Dos;1;5;83,6;10 à 12;10;836;29-juin;
+1139;10;Upper A;Tirage poitrine prise large;Dos;1;1;81,3;10 à 12;9;731,7;29-juin;
+1140;10;Upper A;Tirage poitrine prise large;Dos;1;1;75,5;10 à 12;10;755;29-juin;
+1141;10;Upper A;Tirage poitrine prise large;Dos;1;1;73;10 à 12;10;730;29-juin;
+1142;10;Upper A;Pec deck;Pecs   ;0 ou 1;0;55,1;10 à 12;11;606,1;29-juin;
+1143;10;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;11;550;29-juin;
+1144;10;Upper A;Pec deck;Pecs   ;0 ou 1;0;45;10 à 12;10;450;29-juin;
+1145;10;Upper A;Face pull;Dos;0 ou 1;0;77;12;15;1155;29-juin;
+1146;10;Upper A;Face pull;Dos;0 ou 1;0;82;12;15;1230;29-juin;
+1147;10;Upper A;Face pull;Dos;0 ou 1;0;82;12;15;1230;29-juin;
+1148;10;Upper A;Curl poulie;Biceps;0 ou 1;0;25,5;10;8;204;29-juin;
+1149;10;Upper A;Curl poulie;Biceps;0 ou 1;0;23;10;9;207;29-juin;
+1150;10;Upper A;Curl poulie;Biceps;0 ou 1;0;20,3;10;9;182,7;29-juin;
+1151;10;Upper A;Triceps maintien;Triceps;0 ou 1;0;73;10;10;730;29-juin;
+1152;10;Upper A;Triceps maintien;Triceps;0 ou 1;0;68;10;10;680;29-juin;
+1153;10;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;10;640;29-juin;
+1154;10;Upper B;Shoulder press;Epaules;1 ou 2;1;62,5;8 à 10;9;562,5;30-juin;
+1155;10;Upper B;Shoulder press;Epaules;1 ou 2;1;60;8 à 10;8;480;30-juin;
+1156;10;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;9;495;30-juin;
+1157;10;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;8;440;30-juin;
+1158;10;Upper B;Tractions ;Dos;0;0;0;AMRAP;19;0;30-juin;
+1159;10;Upper B;Tractions ;Dos;0;0;0;AMRAP;13;0;30-juin;
+1160;10;Upper B;Tractions ;Dos;0;0;0;AMRAP;8;0;30-juin;
+1161;10;Upper B;Tractions ;Dos;0;0;0;AMRAP;7;0;30-juin;
+1162;10;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;53,4;12 à 15;13;694,2;30-juin;
+1163;10;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;50;12 à 15;12;600;30-juin;
+1164;10;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;45;12 à 15;12;540;30-juin;
+1165;10;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;13;533;30-juin;
+1166;10;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;13;533;30-juin;
+1167;10;Upper B;Oiseau;Dos + épaules;0 ou 1;0;100;12 à 15;13;1300;30-juin;
+1168;10;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;12;1116;30-juin;
+1169;10;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;14;1204;30-juin;
+1170;10;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;12;1032;30-juin;
+1171;10;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;30-juin;
+1172;10;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;30-juin;
+1173;10;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;30-juin;
+1174;10;Upper B;Curl pupitre;Biceps;0;0;60;10;10;600;30-juin;
+1175;10;Upper B;Curl pupitre;Biceps;0;0;60;10;8;480;30-juin;
+1176;10;Upper B;Curl pupitre;Biceps;0;0;54;10;8;432;30-juin;
+1177;10;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;28;0;30-juin;
+1178;10;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;16;0;30-juin;
+1179;10;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;12;0;30-juin;
+1180;10;Upper B;Triceps maintien;Triceps;0 ou 1;0;64;10;12;768;30-juin;
+1181;10;Upper B;Triceps maintien;Triceps;0 ou 1;0;59;10;10;590;30-juin;
+1182;10;Upper B;Triceps maintien;Triceps;0 ou 1;0;54;10;10;540;30-juin;
+1183;11;Push ;Chest press;Pecs + épaules;2;2;120;5 à 6;6;720;02-juil;
+1184;11;Push ;Chest press;Pecs + épaules;2;2;120;5 à 6;6;720;02-juil;
+1185;11;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;6;690;02-juil;
+1186;11;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;5;575;02-juil;
+1187;11;Push ;Shoulder press;Epaules;2;2;57,5;6 à 8;9;517,5;02-juil;
+1188;11;Push ;Shoulder press;Epaules;2;2;57,5;6 à 8;6;345;02-juil;
+1189;11;Push ;Shoulder press;Epaules;2;2;55;6 à 8;7;385;02-juil;
+1190;11;Push ;Shoulder press;Epaules;2;2;50;6 à 8;7;350;02-juil;
+1191;11;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;62,5;8 à 10;9;562,5;02-juil;
+1192;11;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;7;420;02-juil;
+1193;11;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;8;440;02-juil;
+1194;11;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;50;8 à 10;9;450;02-juil;
+1195;11;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;8;80;02-juil;
+1196;11;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;7,5;6 à 8;8;60;02-juil;
+1197;11;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;7;35;02-juil;
+1198;11;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;0;6 à 8;7;0;02-juil;
+1199;11;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;02-juil;
+1200;11;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;02-juil;
+1201;11;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;02-juil;
+1202;11;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;15;112,5;02-juil;
+1203;11;Push ;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;11;704;02-juil;
+1204;11;Push ;Triceps maintien;Triceps;0 ou 1;0;61,3;10 à 12;10;613;02-juil;
+1205;11;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;10;540;02-juil;
+1206;11;Push ;Triceps maintien;Triceps;0 ou 1;0;50;10 à 12;10;500;02-juil;
+1207;11;Push ;Pec deck;Pecs + épaules;0 ou 1;0;40;12;12;480;02-juil;
+1208;11;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;11;495;02-juil;
+1209;11;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;10;450;02-juil;
+1210;11;Push ;Pec deck;Pecs + épaules;0 ou 1;0;40;12;10;400;02-juil;
+1211;11;Pull;Tractions pronation lestées;Dos;1;1;16,25;5 à 6;6;97,5;03-juil;
+1212;11;Pull;Tractions pronation lestées;Dos;1;1;16,25;5 à 6;5;81,25;03-juil;
+1213;11;Pull;Tractions pronation lestées;Dos;1;1;12,5;5 à 6;5;62,5;03-juil;
+1214;11;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;5;50;03-juil;
+1215;11;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;5;50;03-juil;
+1216;11;Pull;Tirage machine convergente;Dos;1 ou 2;2;87,5;6 à 8;7;612,5;03-juil;
+1217;11;Pull;Tirage machine convergente;Dos;1 ou 2;2;85;6 à 8;6;510;03-juil;
+1218;11;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;6;480;03-juil;
+1219;11;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;8;600;03-juil;
+1220;11;Pull;Tractions suppination lestées;Dos;1;0;5;6 à 8;6;30;03-juil;
+1221;11;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;6;15;03-juil;
+1222;11;Pull;Tractions suppination lestées;Dos;1;0;0;6 à 8;7;0;03-juil;
+1223;11;Pull;Tirage poitrine prise serrée;Dos;1;1;77,6;10;7;543,2;03-juil;
+1224;11;Pull;Tirage poitrine prise serrée;Dos;1;1;73;10;10;730;03-juil;
+1225;11;Pull;Tirage poitrine prise serrée;Dos;1;1;71,6;10;9;644,4;03-juil;
+1226;11;Pull;Tirage poitrine prise large;Dos;1;1;66;10 à 12;12;792;03-juil;
+1227;11;Pull;Tirage poitrine prise large;Dos;1;1;66;10 à 12;10;660;03-juil;
+1228;11;Pull;Tirage poitrine prise large;Dos;1;1;63,6;10 à 12;10;636;03-juil;
+1229;11;Pull;Face pull;Dos;0 ou 1;0;73;15;15;1095;03-juil;
+1230;11;Pull;Face pull;Dos;0 ou 1;0;77;15;15;1155;03-juil;
+1231;11;Pull;Face pull;Dos;0 ou 1;0;77;15;15;1155;03-juil;
+1232;11;Pull;Curl marteau;Biceps;1;1;59;8 à 10;9;531;03-juil;
+1233;11;Pull;Curl marteau;Biceps;1;1;54;8 à 10;10;540;03-juil;
+1234;11;Pull;Curl marteau;Biceps;1;1;51,3;8 à 10;10;513;03-juil;
+1235;11;Pull;Curl marteau;Biceps;1;1;50;8 à 10;10;500;03-juil;
+1236;11;Pull;Triceps maintien;Triceps;0 ou 1;0;77;10 à 12;9;693;03-juil;
+1237;11;Pull;Triceps maintien;Triceps;0 ou 1;0;73;10 à 12;9;657;03-juil;
+1238;11;Pull;Triceps maintien;Triceps;0 ou 1;0;68;10 à 12;10;680;03-juil;
+1239;11;Leg;Presse ;Leg;1;1;330;8 à 10;8;2640;05-juil;
+1240;11;Leg;Presse ;Leg;1;1;330;8 à 10;8;2640;05-juil;
+1241;11;Leg;Presse ;Leg;1;1;330;8 à 10;8;2640;05-juil;
+1242;11;Leg;Presse ;Leg;1;1;320;8 à 10;8;2560;05-juil;
+1243;11;Leg;Squat machine;Leg;1;1;169;6 à 8;8;1352;05-juil;
+1244;11;Leg;Squat machine;Leg;1;1;169;6 à 8;8;1352;05-juil;
+1245;11;Leg;Squat machine;Leg;1;1;169;6 à 8;8;1352;05-juil;
+1246;11;Leg;Squat machine;Leg;1;1;169;6 à 8;8;1352;05-juil;
+1247;11;Leg;Extension cuisses;Leg;0;0;107;6 à 8;7;749;05-juil;
+1248;11;Leg;Extension cuisses;Leg;0;0;100;6 à 8;7;700;05-juil;
+1249;11;Leg;Extension cuisses;Leg;0;0;93;6 à 8;7;651;05-juil;
+1250;11;Leg;Extension cuisses;Leg;0;0;86;6 à 8;7;602;05-juil;
+1251;11;Upper A;Chest press incliné;Pecs + épaules;2;2;90;6 à 8;8;720;06-juil;
+1252;11;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;8;680;06-juil;
+1253;11;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;6;510;06-juil;
+1254;11;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;6;480;06-juil;
+1255;11;Upper A;Tirage machine convergente;Dos;1 ou 2;1;92,5;8 à 10;9;832,5;06-juil;
+1256;11;Upper A;Tirage machine convergente;Dos;1 ou 2;1;90;8 à 10;7;630;06-juil;
+1257;11;Upper A;Tirage machine convergente;Dos;1 ou 2;1;85;8 à 10;7;595;06-juil;
+1258;11;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;8;640;06-juil;
+1259;11;Upper A;Chest press  ;Pecs;1;1;102,5;8 à 10;9;922,5;06-juil;
+1260;11;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;8;720;06-juil;
+1261;11;Upper A;Chest press  ;Pecs;1;1;80;8 à 10;9;720;06-juil;
+1262;11;Upper A;Tirage poitrine prise large;Dos;1;5;83,6;10 à 12;11;919,6;06-juil;
+1263;11;Upper A;Tirage poitrine prise large;Dos;1;1;81,3;10 à 12;10;813;06-juil;
+1264;11;Upper A;Tirage poitrine prise large;Dos;1;1;75,5;10 à 12;11;830,5;06-juil;
+1265;11;Upper A;Tirage poitrine prise large;Dos;1;1;73;10 à 12;10;730;06-juil;
+1266;11;Upper A;Pec deck;Pecs   ;0 ou 1;0;55,1;10 à 12;11;606,1;06-juil;
+1267;11;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;11;550;06-juil;
+1268;11;Upper A;Pec deck;Pecs   ;0 ou 1;0;45;10 à 12;10;450;06-juil;
+1269;11;Upper A;Face pull;Dos;0 ou 1;0;82;12;15;1230;06-juil;
+1270;11;Upper A;Face pull;Dos;0 ou 1;0;86;12;15;1290;06-juil;
+1271;11;Upper A;Face pull;Dos;0 ou 1;0;86;12;15;1290;06-juil;
+1272;11;Upper A;Curl poulie;Biceps;0 ou 1;0;25,5;10;9;229,5;06-juil;
+1273;11;Upper A;Curl poulie;Biceps;0 ou 1;0;23;10;8;184;06-juil;
+1274;11;Upper A;Curl poulie;Biceps;0 ou 1;0;20,3;10;9;182,7;06-juil;
+1275;11;Upper A;Triceps maintien;Triceps;0 ou 1;0;73;10;12;876;06-juil;
+1276;11;Upper A;Triceps maintien;Triceps;0 ou 1;0;68;10;12;816;06-juil;
+1277;11;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;11;704;06-juil;
+1278;11;Upper B;Shoulder press;Epaules;1 ou 2;1;62,5;8 à 10;10;625;07-juil;
+1279;11;Upper B;Shoulder press;Epaules;1 ou 2;1;62,5;8 à 10;10;625;07-juil;
+1280;11;Upper B;Shoulder press;Epaules;1 ou 2;1;62,5;8 à 10;6;375;07-juil;
+1281;11;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;10;550;07-juil;
+1282;11;Upper B;Tractions ;Dos;0;0;0;AMRAP;18;0;07-juil;
+1283;11;Upper B;Tractions ;Dos;0;0;0;AMRAP;12;0;07-juil;
+1284;11;Upper B;Tractions ;Dos;0;0;0;AMRAP;9;0;07-juil;
+1285;11;Upper B;Tractions ;Dos;0;0;0;AMRAP;8;0;07-juil;
+1286;11;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;54;12 à 15;13;702;07-juil;
+1287;11;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;50;12 à 15;13;650;07-juil;
+1288;11;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;45;12 à 15;13;585;07-juil;
+1289;11;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;14;574;07-juil;
+1290;11;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;13;533;07-juil;
+1291;11;Upper B;Oiseau;Dos + épaules;0 ou 1;0;100;12 à 15;14;1400;07-juil;
+1292;11;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;12;1116;07-juil;
+1293;11;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;13;1118;07-juil;
+1294;11;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;12;1032;07-juil;
+1295;11;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;07-juil;
+1296;11;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;07-juil;
+1297;11;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;07-juil;
+1298;11;Upper B;Curl pupitre;Biceps;0;0;60;10;10;600;07-juil;
+1299;11;Upper B;Curl pupitre;Biceps;0;0;57;10;9;513;07-juil;
+1300;11;Upper B;Curl pupitre;Biceps;0;0;54;10;8;432;07-juil;
+1301;11;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;29;0;07-juil;
+1302;11;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;17;0;07-juil;
+1303;11;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;12;0;07-juil;
+1304;11;Upper B;Triceps maintien;Triceps;0 ou 1;0;68;10;8;544;07-juil;
+1305;11;Upper B;Triceps maintien;Triceps;0 ou 1;0;59;10;9;531;07-juil;
+1306;11;Upper B;Triceps maintien;Triceps;0 ou 1;0;54;10;9;486;07-juil;
+1307;12;Pull;Tractions pronation lestées;Dos;1;1;17,5;5 à 6;5;87,5;09-juil;
+1308;12;Pull;Tractions pronation lestées;Dos;1;1;16,25;5 à 6;5;81,25;09-juil;
+1309;12;Pull;Tractions pronation lestées;Dos;1;1;12,5;5 à 6;6;75;09-juil;
+1310;12;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;6;60;09-juil;
+1311;12;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;5;50;09-juil;
+1312;12;Pull;Tirage machine convergente;Dos;1 ou 2;2;87,5;6 à 8;7;612,5;09-juil;
+1313;12;Pull;Tirage machine convergente;Dos;1 ou 2;2;85;6 à 8;6;510;09-juil;
+1314;12;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;7;560;09-juil;
+1315;12;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;6;480;09-juil;
+1316;12;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;09-juil;
+1317;12;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;09-juil;
+1318;12;Pull;Tractions suppination lestées;Dos;1;0;0;6 à 8;6;0;09-juil;
+1319;12;Pull;Tirage poitrine prise serrée;Dos;1;1;75,3;10;10;753;09-juil;
+1320;12;Pull;Tirage poitrine prise serrée;Dos;1;1;73;10;9;657;09-juil;
+1321;12;Pull;Tirage poitrine prise serrée;Dos;1;1;68,3;10;9;614,7;09-juil;
+1322;12;Pull;Tirage poitrine prise large;Dos;1;1;66;10 à 12;10;660;09-juil;
+1323;12;Pull;Tirage poitrine prise large;Dos;1;1;66;10 à 12;10;660;09-juil;
+1324;12;Pull;Tirage poitrine prise large;Dos;1;1;63,6;10 à 12;10;636;09-juil;
+1325;12;Pull;Face pull;Dos;0 ou 1;0;73;15;15;1095;09-juil;
+1326;12;Pull;Face pull;Dos;0 ou 1;0;77;15;15;1155;09-juil;
+1327;12;Pull;Face pull;Dos;0 ou 1;0;77;15;15;1155;09-juil;
+1328;12;Pull;Curl marteau;Biceps;1;1;59;8 à 10;9;531;09-juil;
+1329;12;Pull;Curl marteau;Biceps;1;1;54;8 à 10;10;540;09-juil;
+1330;12;Pull;Curl marteau;Biceps;1;1;51,3;8 à 10;10;513;09-juil;
+1331;12;Pull;Curl marteau;Biceps;1;1;50;8 à 10;10;500;09-juil;
+1332;12;Pull;Triceps maintien;Triceps;0 ou 1;0;77;10 à 12;9;693;09-juil;
+1333;12;Pull;Triceps maintien;Triceps;0 ou 1;0;73;10 à 12;9;657;09-juil;
+1334;12;Pull;Triceps maintien;Triceps;0 ou 1;0;68;10 à 12;10;680;09-juil;
+1335;12;Pull;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;10;640;09-juil;
+1336;12;Push ;Chest press;Pecs + épaules;2;2;120;5 à 6;8;960;12-juil;
+1337;12;Push ;Chest press;Pecs + épaules;2;2;120;5 à 6;5;600;12-juil;
+1338;12;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;6;690;12-juil;
+1339;12;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;5;575;12-juil;
+1340;12;Push ;Shoulder press;Epaules;2;2;57,5;6 à 8;9;517,5;12-juil;
+1341;12;Push ;Shoulder press;Epaules;2;2;57,5;6 à 8;6;345;12-juil;
+1342;12;Push ;Shoulder press;Epaules;2;2;55;6 à 8;7;385;12-juil;
+1343;12;Push ;Shoulder press;Epaules;2;2;50;6 à 8;7;350;12-juil;
+1344;12;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;62,5;8 à 10;9;562,5;12-juil;
+1345;12;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;7;420;12-juil;
+1346;12;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;55;8 à 10;8;440;12-juil;
+1347;12;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;50;8 à 10;9;450;12-juil;
+1348;12;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;9;90;12-juil;
+1349;12;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;7;70;12-juil;
+1350;12;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;7,5;6 à 8;7;52,5;12-juil;
+1351;12;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;6;30;12-juil;
+1352;12;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;12-juil;
+1353;12;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;12-juil;
+1354;12;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;12-juil;
+1355;12;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;15;112,5;12-juil;
+1356;12;Push ;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;12;768;12-juil;
+1357;12;Push ;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;10;640;12-juil;
+1358;12;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;10;590;12-juil;
+1359;12;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;9;486;12-juil;
+1360;12;Push ;Pec deck;Pecs + épaules;0 ou 1;0;40;12;12;480;12-juil;
+1361;12;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;11;495;12-juil;
+1362;12;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;10;450;12-juil;
+1363;12;Push ;Pec deck;Pecs + épaules;0 ou 1;0;40;12;10;400;12-juil;
+1364;12;Leg;Presse ;Leg;1;1;330;8 à 10;10;3300;13-juil;
+1365;12;Leg;Presse ;Leg;1;1;330;8 à 10;8;2640;13-juil;
+1366;12;Leg;Presse ;Leg;1;1;330;8 à 10;8;2640;13-juil;
+1367;12;Leg;Presse ;Leg;1;1;330;8 à 10;7;2310;13-juil;
+1368;12;Leg;Squat machine;Leg;1;1;174;6 à 8;8;1392;13-juil;
+1369;12;Leg;Squat machine;Leg;1;1;174;6 à 8;8;1392;13-juil;
+1370;12;Leg;Squat machine;Leg;1;1;174;6 à 8;8;1392;13-juil;
+1371;12;Leg;Squat machine;Leg;1;1;174;6 à 8;8;1392;13-juil;
+1372;12;Leg;Extension cuisses;Leg;0;0;107;6 à 8;7;749;13-juil;
+1373;12;Leg;Extension cuisses;Leg;0;0;100;6 à 8;7;700;13-juil;
+1374;12;Leg;Extension cuisses;Leg;0;0;93;6 à 8;8;744;13-juil;
+1375;12;Leg;Extension cuisses;Leg;0;0;86;6 à 8;8;688;13-juil;
+1376;12;Leg;Triceps maintien;Triceps;0;0;77;8 à 10;11;847;13-juil;
+1377;12;Leg;Triceps maintien;Triceps;0;0;73;8 à 10;9;657;13-juil;
+1378;12;Leg;Triceps maintien;Triceps;0;0;64;8 à 10;12;768;13-juil;
+1379;12;Upper A;Chest press incliné;Pecs + épaules;2;2;90;6 à 8;8;720;14-juil;
+1380;12;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;8;680;14-juil;
+1381;12;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;6;510;14-juil;
+1382;12;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;6;480;14-juil;
+1383;12;Upper A;Tirage machine convergente;Dos;1 ou 2;1;92,5;8 à 10;10;925;14-juil;
+1384;12;Upper A;Tirage machine convergente;Dos;1 ou 2;1;90;8 à 10;9;810;14-juil;
+1385;12;Upper A;Tirage machine convergente;Dos;1 ou 2;1;85;8 à 10;8;680;14-juil;
+1386;12;Upper A;Tirage machine convergente;Dos;1 ou 2;1;80;8 à 10;9;720;14-juil;
+1387;12;Upper A;Chest press  ;Pecs;1;1;102,5;8 à 10;9;922,5;14-juil;
+1388;12;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;8;720;14-juil;
+1389;12;Upper A;Chest press  ;Pecs;1;1;80;8 à 10;9;720;14-juil;
+1390;12;Upper A;Tirage poitrine prise large;Dos;1;5;83,6;10 à 12;12;1003,2;14-juil;
+1391;12;Upper A;Tirage poitrine prise large;Dos;1;1;81,3;10 à 12;10;813;14-juil;
+1392;12;Upper A;Tirage poitrine prise large;Dos;1;1;75,5;10 à 12;12;906;14-juil;
+1393;12;Upper A;Tirage poitrine prise large;Dos;1;1;73;10 à 12;10;730;14-juil;
+1394;12;Upper A;Pec deck;Pecs   ;0 ou 1;0;55,1;10 à 12;11;606,1;14-juil;
+1395;12;Upper A;Pec deck;Pecs   ;0 ou 1;0;50;10 à 12;11;550;14-juil;
+1396;12;Upper A;Pec deck;Pecs   ;0 ou 1;0;45;10 à 12;10;450;14-juil;
+1397;12;Upper A;Face pull;Dos;0 ou 1;0;86;12;15;1290;14-juil;
+1398;12;Upper A;Face pull;Dos;0 ou 1;0;91;12;15;1365;14-juil;
+1399;12;Upper A;Face pull;Dos;0 ou 1;0;91;12;15;1365;14-juil;
+1400;12;Upper A;Curl poulie;Biceps;0 ou 1;0;25,5;10;7;178,5;14-juil;
+1401;12;Upper A;Curl poulie;Biceps;0 ou 1;0;20,3;10;9;182,7;14-juil;
+1402;12;Upper A;Curl poulie;Biceps;0 ou 1;0;18;10;9;162;14-juil;
+1403;12;Upper A;Triceps maintien;Triceps;0 ou 1;0;73;10;12;876;14-juil;
+1404;12;Upper A;Triceps maintien;Triceps;0 ou 1;0;68;10;12;816;14-juil;
+1405;12;Upper A;Triceps maintien;Triceps;0 ou 1;0;64;10;11;704;14-juil;
+1406;12;Upper B;Shoulder press;Epaules;1 ou 2;1;65;8 à 10;8;520;15-juil;
+1407;12;Upper B;Shoulder press;Epaules;1 ou 2;1;62,5;8 à 10;8;500;15-juil;
+1408;12;Upper B;Shoulder press;Epaules;1 ou 2;1;60;8 à 10;7;420;15-juil;
+1409;12;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;8;440;15-juil;
+1410;12;Upper B;Tractions ;Dos;0;0;0;AMRAP;18;0;15-juil;
+1411;12;Upper B;Tractions ;Dos;0;0;0;AMRAP;13;0;15-juil;
+1412;12;Upper B;Tractions ;Dos;0;0;0;AMRAP;9;0;15-juil;
+1413;12;Upper B;Tractions ;Dos;0;0;0;AMRAP;8;0;15-juil;
+1414;12;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;54;12 à 15;13;702;15-juil;
+1415;12;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;50;12 à 15;15;750;15-juil;
+1416;12;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;50;12 à 15;12;600;15-juil;
+1417;12;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;45;12 à 15;12;540;15-juil;
+1418;12;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;14;574;15-juil;
+1419;12;Upper B;Oiseau;Dos + épaules;0 ou 1;0;100;12 à 15;15;1500;15-juil;
+1420;12;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;15;1395;15-juil;
+1421;12;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;12;1116;15-juil;
+1422;12;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;13;1118;15-juil;
+1423;12;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;15-juil;
+1424;12;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;15-juil;
+1425;12;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;15-juil;
+1426;12;Upper B;Curl pupitre;Biceps;0;0;60;10;10;600;15-juil;
+1427;12;Upper B;Curl pupitre;Biceps;0;0;57;10;9;513;15-juil;
+1428;12;Upper B;Curl pupitre;Biceps;0;0;54;10;8;432;15-juil;
+1429;12;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;29;0;15-juil;
+1430;12;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;16;0;15-juil;
+1431;12;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;12;0;15-juil;
+1432;12;Upper B;Triceps maintien;Triceps;0 ou 1;0;68;10;7;476;15-juil;
+1433;12;Upper B;Triceps maintien;Triceps;0 ou 1;0;54;10;11;594;15-juil;
+1434;12;Upper B;Triceps maintien;Triceps;0 ou 1;0;54;10;9;486;15-juil;
+1435;13;Push ;Chest press;Pecs + épaules;2;2;120;5 à 6;7;840;17-juil;
+1436;13;Push ;Chest press;Pecs + épaules;2;2;120;5 à 6;5;600;17-juil;
+1437;13;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;5;575;17-juil;
+1438;13;Push ;Chest press;Pecs + épaules;2;2;110;5 à 6;5;550;17-juil;
+1439;13;Push ;Shoulder press;Epaules;2;2;57,5;6 à 8;9;517,5;17-juil;
+1440;13;Push ;Shoulder press;Epaules;2;2;57,5;6 à 8;7;402,5;17-juil;
+1441;13;Push ;Shoulder press;Epaules;2;2;55;6 à 8;7;385;17-juil;
+1442;13;Push ;Shoulder press;Epaules;2;2;50;6 à 8;8;400;17-juil;
+1443;13;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;62,5;8 à 10;10;625;17-juil;
+1444;13;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;62,5;8 à 10;8;500;17-juil;
+1445;13;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;8;480;17-juil;
+1446;13;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;57,5;8 à 10;7;402,5;17-juil;
+1447;13;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;11,25;6 à 8;8;90;17-juil;
+1448;13;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;7;70;17-juil;
+1449;13;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;7,5;6 à 8;6;45;17-juil;
+1450;13;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;6;30;17-juil;
+1451;13;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;17-juil;
+1452;13;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;17-juil;
+1453;13;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;17-juil;
+1454;13;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;15;112,5;17-juil;
+1455;13;Push ;Triceps maintien;Triceps;0 ou 1;0;68;10 à 12;12;816;17-juil;
+1456;13;Push ;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;10;640;17-juil;
+1457;13;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;11;649;17-juil;
+1458;13;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;11;594;17-juil;
+1459;13;Push ;Pec deck;Pecs + épaules;0 ou 1;0;40;12;11;440;17-juil;
+1460;13;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;7;315;17-juil;
+1461;13;Push ;Pec deck;Pecs + épaules;0 ou 1;0;40;12;10;400;17-juil;
+1462;13;Push ;Pec deck;Pecs + épaules;0 ou 1;0;40;12;9;360;17-juil;
+1463;13;Pull;Tractions pronation lestées;Dos;1;1;17,5;5 à 6;6;105;18-juil;
+1464;13;Pull;Tractions pronation lestées;Dos;1;1;16,25;5 à 6;5;81,25;18-juil;
+1465;13;Pull;Tractions pronation lestées;Dos;1;1;13,75;5 à 6;6;82,5;18-juil;
+1466;13;Pull;Tractions pronation lestées;Dos;1;1;13,75;5 à 6;5;68,75;18-juil;
+1467;13;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;6;60;18-juil;
+1468;13;Pull;Tirage machine convergente;Dos;1 ou 2;2;87,5;6 à 8;10;875;18-juil;
+1469;13;Pull;Tirage machine convergente;Dos;1 ou 2;2;87,5;6 à 8;8;700;18-juil;
+1470;13;Pull;Tirage machine convergente;Dos;1 ou 2;2;85;6 à 8;7;595;18-juil;
+1471;13;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;7;560;18-juil;
+1472;13;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;9;22,5;18-juil;
+1473;13;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;18-juil;
+1474;13;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;7;17,5;18-juil;
+1475;13;Pull;Tirage poitrine prise serrée;Dos;1;1;77,6;10;10;776;18-juil;
+1476;13;Pull;Tirage poitrine prise serrée;Dos;1;1;73;10;10;730;18-juil;
+1477;13;Pull;Tirage poitrine prise serrée;Dos;1;1;68,3;10;10;683;18-juil;
+1478;13;Pull;Tirage poitrine prise large;Dos;1;1;68,3;10 à 12;11;751,3;18-juil;
+1479;13;Pull;Tirage poitrine prise large;Dos;1;1;70,6;10 à 12;10;706;18-juil;
+1480;13;Pull;Tirage poitrine prise large;Dos;1;1;68,3;10 à 12;9;614,7;18-juil;
+1481;13;Pull;Face pull;Dos;0 ou 1;0;77;15;15;1155;18-juil;
+1482;13;Pull;Face pull;Dos;0 ou 1;0;82;15;15;1230;18-juil;
+1483;13;Pull;Face pull;Dos;0 ou 1;0;82;15;15;1230;18-juil;
+1484;13;Pull;Curl marteau;Biceps;1;1;59;8 à 10;10;590;18-juil;
+1485;13;Pull;Curl marteau;Biceps;1;1;56,3;8 à 10;9;506,7;18-juil;
+1486;13;Pull;Curl marteau;Biceps;1;1;51,3;8 à 10;10;513;18-juil;
+1487;13;Pull;Curl marteau;Biceps;1;1;51,3;8 à 10;8;410,4;18-juil;
+1488;13;Leg;Presse ;Leg;1;1;330;8 à 10;10;3300;21-juil;
+1489;13;Leg;Presse ;Leg;1;1;330;8 à 10;10;3300;21-juil;
+1490;13;Leg;Presse ;Leg;1;1;330;8 à 10;10;3300;21-juil;
+1491;13;Leg;Presse ;Leg;1;1;330;8 à 10;10;3300;21-juil;
+1492;13;Leg;Squat machine;Leg;1;1;179;6 à 8;8;1432;21-juil;
+1493;13;Leg;Squat machine;Leg;1;1;179;6 à 8;8;1432;21-juil;
+1494;13;Leg;Squat machine;Leg;1;1;179;6 à 8;8;1432;21-juil;
+1495;13;Leg;Squat machine;Leg;1;1;179;6 à 8;8;1432;21-juil;
+1496;13;Leg;Extension cuisses;Leg;0;0;107;6 à 8;8;856;21-juil;
+1497;13;Leg;Extension cuisses;Leg;0;0;100;6 à 8;8;800;21-juil;
+1498;13;Leg;Extension cuisses;Leg;0;0;93;6 à 8;8;744;21-juil;
+1499;13;Leg;Extension cuisses;Leg;0;0;86;6 à 8;8;688;21-juil;
+1500;13;Upper A;Chest press incliné;Pecs + épaules;2;2;92,5;6 à 8;7;647,5;21-juil;
+1501;13;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;7;595;21-juil;
+1502;13;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;7;560;21-juil;
+1503;13;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;8;640;21-juil;
+1504;13;Upper A;Tirage machine convergente;Dos;1 ou 2;1;95;8 à 10;10;950;21-juil;
+1505;13;Upper A;Tirage machine convergente;Dos;1 ou 2;1;95;8 à 10;8;760;21-juil;
+1506;13;Upper A;Tirage machine convergente;Dos;1 ou 2;1;90;8 à 10;7;630;21-juil;
+1507;13;Upper A;Tirage machine convergente;Dos;1 ou 2;1;85;8 à 10;8;680;21-juil;
+1508;13;Upper A;Chest press  ;Pecs;1;1;102,5;8 à 10;11;1127,5;21-juil;
+1509;13;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;9;810;21-juil;
+1510;13;Upper A;Chest press  ;Pecs;1;1;80;8 à 10;9;720;21-juil;
+1511;13;Upper A;Tirage poitrine prise large;Dos;1;5;86;10 à 12;10;860;21-juil;
+1512;13;Upper A;Tirage poitrine prise large;Dos;1;1;81,3;10 à 12;10;813;21-juil;
+1513;13;Upper A;Tirage poitrine prise large;Dos;1;1;79;10 à 12;10;790;21-juil;
+1514;13;Upper A;Tirage poitrine prise large;Dos;1;1;73;10 à 12;10;730;21-juil;
+1515;13;Upper A;Pec deck;Pecs   ;0 ou 1;0;55,1;10 à 12;12;661,2;21-juil;
+1516;13;Upper A;Pec deck;Pecs   ;0 ou 1;0;55,1;10 à 12;10;551;21-juil;
+1517;13;Upper A;Pec deck;Pecs   ;0 ou 1;0;51,1;10 à 12;9;459,9;21-juil;
+1518;13;Upper A;Face pull;Dos;0 ou 1;0;91;12;15;1365;21-juil;
+1519;13;Upper A;Face pull;Dos;0 ou 1;0;93,3;12;15;1399,5;21-juil;
+1520;13;Upper A;Face pull;Dos;0 ou 1;0;93,3;12;15;1399,5;21-juil;
+1521;13;Upper A;Curl poulie;Biceps;0 ou 1;0;25,5;10;7;178,5;21-juil;
+1522;13;Upper A;Curl poulie;Biceps;0 ou 1;0;20,3;10;8;162,4;21-juil;
+1523;13;Upper A;Curl poulie;Biceps;0 ou 1;0;18;10;9;162;21-juil;
+1524;13;Upper A;Triceps maintien;Triceps;0 ou 1;0;77;10;9;693;21-juil;
+1525;13;Upper A;Triceps maintien;Triceps;0 ou 1;0;73;10;8;584;21-juil;
+1526;13;Upper A;Triceps maintien;Triceps;0 ou 1;0;68;10;9;612;21-juil;
+1527;13;Upper B;Shoulder press;Epaules;1 ou 2;1;65;8 à 10;10;650;22-juil;
+1528;13;Upper B;Shoulder press;Epaules;1 ou 2;1;62,5;8 à 10;8;500;22-juil;
+1529;13;Upper B;Shoulder press;Epaules;1 ou 2;1;60;8 à 10;8;480;22-juil;
+1530;13;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;7;385;22-juil;
+1531;13;Upper B;Tractions ;Dos;0;0;0;AMRAP;19;0;22-juil;
+1532;13;Upper B;Tractions ;Dos;0;0;0;AMRAP;13;0;22-juil;
+1533;13;Upper B;Tractions ;Dos;0;0;0;AMRAP;9;0;22-juil;
+1534;13;Upper B;Tractions ;Dos;0;0;0;AMRAP;9;0;22-juil;
+1535;13;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;54;12 à 15;15;810;22-juil;
+1536;13;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;54;12 à 15;10;540;22-juil;
+1537;13;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;50;12 à 15;13;650;22-juil;
+1538;13;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;45;12 à 15;11;495;22-juil;
+1539;13;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;13;533;22-juil;
+1540;13;Upper B;Oiseau;Dos + épaules;0 ou 1;0;107;12 à 15;11;1177;22-juil;
+1541;13;Upper B;Oiseau;Dos + épaules;0 ou 1;0;100;12 à 15;10;1000;22-juil;
+1542;13;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;11;1023;22-juil;
+1543;13;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;12;1032;22-juil;
+1544;13;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;22-juil;
+1545;13;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;22-juil;
+1546;13;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;22-juil;
+1547;13;Upper B;Curl pupitre;Biceps;0;0;60;10;10;600;22-juil;
+1548;13;Upper B;Curl pupitre;Biceps;0;0;57;10;8;456;22-juil;
+1549;13;Upper B;Curl pupitre;Biceps;0;0;50;10;10;500;22-juil;
+1550;13;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;30;0;22-juil;
+1551;13;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;16;0;22-juil;
+1552;13;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;12;0;22-juil;
+1553;13;Upper B;Triceps maintien;Triceps;0 ou 1;0;68;10;10;680;22-juil;
+1554;13;Upper B;Triceps maintien;Triceps;0 ou 1;0;59;10;10;590;22-juil;
+1555;13;Upper B;Triceps maintien;Triceps;0 ou 1;0;54;10;10;540;22-juil;
+1556;14;Push ;Chest press;Pecs + épaules;2;2;125;5 à 6;7;875;30-juil;
+1557;14;Push ;Chest press;Pecs + épaules;2;2;125;5 à 6;5;625;30-juil;
+1558;14;Push ;Chest press;Pecs + épaules;2;2;120;5 à 6;5;600;30-juil;
+1559;14;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;5;575;30-juil;
+1560;14;Push ;Shoulder press;Epaules;2;2;62,5;6 à 8;7;437,5;30-juil;
+1561;14;Push ;Shoulder press;Epaules;2;2;57,5;6 à 8;7;402,5;30-juil;
+1562;14;Push ;Shoulder press;Epaules;2;2;55;6 à 8;7;385;30-juil;
+1563;14;Push ;Shoulder press;Epaules;2;2;50;6 à 8;8;400;30-juil;
+1564;14;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;65;8 à 10;10;650;30-juil;
+1565;14;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;62,5;8 à 10;10;625;30-juil;
+1566;14;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;62,5;8 à 10;8;500;30-juil;
+1567;14;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;8;480;30-juil;
+1568;14;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;12,5;6 à 8;8;100;30-juil;
+1569;14;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;7;70;30-juil;
+1570;14;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;6;30;30-juil;
+1571;14;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;0;6 à 8;8;0;30-juil;
+1572;14;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;30-juil;
+1573;14;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;30-juil;
+1574;14;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;30-juil;
+1575;14;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;15;112,5;30-juil;
+1576;14;Push ;Triceps maintien;Triceps;0 ou 1;0;68;10 à 12;6;408;30-juil;
+1577;14;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;10;590;30-juil;
+1578;14;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;11;594;30-juil;
+1579;14;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;9;486;30-juil;
+1580;14;Push ;Pec deck;Pecs + épaules;0 ou 1;0;41;12;11;451;30-juil;
+1581;14;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;8;360;30-juil;
+1582;14;Push ;Pec deck;Pecs + épaules;0 ou 1;0;41;12;9;369;30-juil;
+1583;14;Push ;Pec deck;Pecs + épaules;0 ou 1;0;36;12;10;360;30-juil;
+1584;14;Pull;Tractions pronation lestées;Dos;1;1;17,5;5 à 6;5;87,5;02-août;
+1585;14;Pull;Tractions pronation lestées;Dos;1;1;15;5 à 6;5;75;02-août;
+1586;14;Pull;Tractions pronation lestées;Dos;1;1;13,75;5 à 6;5;68,75;02-août;
+1587;14;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;5;50;02-août;
+1588;14;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;6;45;02-août;
+1589;14;Pull;Tirage machine convergente;Dos;1 ou 2;2;87,5;6 à 8;10;875;02-août;
+1590;14;Pull;Tirage machine convergente;Dos;1 ou 2;2;87,5;6 à 8;8;700;02-août;
+1591;14;Pull;Tirage machine convergente;Dos;1 ou 2;2;85;6 à 8;7;595;02-août;
+1592;14;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;7;560;02-août;
+1593;14;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;9;22,5;02-août;
+1594;14;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;02-août;
+1595;14;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;7;17,5;02-août;
+1596;14;Pull;Tirage poitrine prise serrée;Dos;1;1;77,6;10;10;776;02-août;
+1597;14;Pull;Tirage poitrine prise serrée;Dos;1;1;73;10;10;730;02-août;
+1598;14;Pull;Tirage poitrine prise serrée;Dos;1;1;68,3;10;10;683;02-août;
+1599;14;Pull;Tirage poitrine prise large;Dos;1;1;70,6;10 à 12;10;706;02-août;
+1600;14;Pull;Tirage poitrine prise large;Dos;1;1;66;10 à 12;10;660;02-août;
+1601;14;Pull;Tirage poitrine prise large;Dos;1;1;66;10 à 12;9;594;02-août;
+1602;14;Leg;Presse ;Leg;1;1;330;8 à 10;10;3300;03-août;
+1603;14;Leg;Presse ;Leg;1;1;330;8 à 10;10;3300;03-août;
+1604;14;Leg;Presse ;Leg;1;1;330;8 à 10;10;3300;03-août;
+1605;14;Leg;Presse ;Leg;1;1;330;8 à 10;10;3300;03-août;
+1606;14;Leg;Squat machine;Leg;1;1;179;6 à 8;8;1432;03-août;
+1607;14;Leg;Squat machine;Leg;1;1;179;6 à 8;8;1432;03-août;
+1608;14;Leg;Squat machine;Leg;1;1;179;6 à 8;8;1432;03-août;
+1609;14;Leg;Squat machine;Leg;1;1;179;6 à 8;8;1432;03-août;
+1610;14;Leg;Extension cuisses;Leg;0;0;107;6 à 8;8;856;03-août;
+1611;14;Leg;Extension cuisses;Leg;0;0;100;6 à 8;8;800;03-août;
+1612;14;Leg;Extension cuisses;Leg;0;0;93;6 à 8;8;744;03-août;
+1613;14;Leg;Extension cuisses;Leg;0;0;86;6 à 8;8;688;03-août;
+1614;14;Leg ;Triceps maintien;Triceps;0;0;77;10 à 12;12;924;03-août;
+1615;14;Leg ;Triceps maintien;Triceps;0;0;73;10 à 12;10;730;03-août;
+1616;14;Leg ;Triceps maintien;Triceps;0;0;68;10 à 12;9;612;03-août;
+1617;15;Push ;Chest press;Pecs + épaules;2;2;130;5 à 6;5;650;05-août;
+1618;15;Push ;Chest press;Pecs + épaules;2;2;125;5 à 6;5;625;05-août;
+1619;15;Push ;Chest press;Pecs + épaules;2;2;120;5 à 6;5;600;05-août;
+1620;15;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;6;690;05-août;
+1621;15;Push ;Shoulder press;Epaules;2;2;62,5;6 à 8;8;500;05-août;
+1622;15;Push ;Shoulder press;Epaules;2;2;60;6 à 8;8;480;05-août;
+1623;15;Push ;Shoulder press;Epaules;2;2;57,5;6 à 8;7;402,5;05-août;
+1624;15;Push ;Shoulder press;Epaules;2;2;55;6 à 8;7;385;05-août;
+1625;15;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;70;8 à 10;9;630;05-août;
+1626;15;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;70;8 à 10;8;560;05-août;
+1627;15;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;65;8 à 10;8;520;05-août;
+1628;15;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;62,5;8 à 10;8;500;05-août;
+1629;15;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;8;80;05-août;
+1630;15;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;7;70;05-août;
+1631;15;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;7;35;05-août;
+1632;15;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;0;6 à 8;7;0;05-août;
+1633;15;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;05-août;
+1634;15;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;05-août;
+1635;15;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;05-août;
+1636;15;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;15;112,5;05-août;
+1637;15;Push ;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;11;704;05-août;
+1638;15;Push ;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;9;576;05-août;
+1639;15;Push ;Triceps maintien;Triceps;0 ou 1;0;59;10 à 12;10;590;05-août;
+1640;15;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;10;540;05-août;
+1641;15;Push ;Pec deck;Pecs + épaules;0 ou 1;0;41;12;12;492;05-août;
+1642;15;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;11;495;05-août;
+1643;15;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;10;450;05-août;
+1644;15;Push ;Pec deck;Pecs + épaules;0 ou 1;0;41;12;12;492;05-août;
+1645;15;Pull;Tractions pronation lestées;Dos;1;1;17,5;5 à 6;5;87,5;06-août;
+1646;15;Pull;Tractions pronation lestées;Dos;1;1;15;5 à 6;5;75;06-août;
+1647;15;Pull;Tractions pronation lestées;Dos;1;1;13,75;5 à 6;5;68,75;06-août;
+1648;15;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;5;50;06-août;
+1649;15;Pull;Tractions pronation lestées;Dos;1;1;7,5;5 à 6;5;37,5;06-août;
+1650;15;Pull;Tirage machine convergente;Dos;1 ou 2;2;90;6 à 8;10;900;06-août;
+1651;15;Pull;Tirage machine convergente;Dos;1 ou 2;2;90;6 à 8;7;630;06-août;
+1652;15;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;8;640;06-août;
+1653;15;Pull;Tirage machine convergente;Dos;1 ou 2;2;75;6 à 8;10;750;06-août;
+1654;15;Pull;Tractions suppination lestées;Dos;1;0;0;6 à 8;11;0;06-août;
+1655;15;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;7;17,5;06-août;
+1656;15;Pull;Tractions suppination lestées;Dos;1;0;0;6 à 8;7;0;06-août;
+1657;15;Pull;Tirage poitrine prise serrée;Dos;1;1;77,6;10;9;698,4;06-août;
+1658;15;Pull;Tirage poitrine prise serrée;Dos;1;1;75,3;10;10;753;06-août;
+1659;15;Pull;Tirage poitrine prise serrée;Dos;1;1;70,6;10;10;706;06-août;
+1660;15;Pull;Tirage poitrine prise large;Dos;1;1;70,6;10 à 12;10;706;06-août;
+1661;15;Pull;Tirage poitrine prise large;Dos;1;1;66;10 à 12;10;660;06-août;
+1662;15;Pull;Tirage poitrine prise large;Dos;1;1;66;10 à 12;10;660;06-août;
+1663;15;Pull;Face pull;Dos;0 ou 1;0;91;15;15;1365;06-août;
+1664;15;Pull;Face pull;Dos;0 ou 1;0;91;15;12;1092;06-août;
+1665;15;Pull;Face pull;Dos;0 ou 1;0;82;15;13;1066;06-août;
+1666;15;Pull;Curl marteau;Biceps;1;1;59;8 à 10;7;413;06-août;
+1667;15;Pull;Curl marteau;Biceps;1;1;50;8 à 10;9;450;06-août;
+1668;15;Pull;Curl marteau;Biceps;1;1;45;8 à 10;12;540;06-août;
+1669;15;Pull;Curl marteau;Biceps;1;1;45;8 à 10;11;495;06-août;
+1670;15;Leg;Presse ;Leg;1;1;340;8 à 10;10;3400;08-août;
+1671;15;Leg;Presse ;Leg;1;1;340;8 à 10;10;3400;08-août;
+1672;15;Leg;Presse ;Leg;1;1;340;8 à 10;8;2720;08-août;
+1673;15;Leg;Presse ;Leg;1;1;320;8 à 10;10;3200;08-août;
+1674;15;Leg;Squat machine;Leg;1;1;184;6 à 8;8;1472;08-août;
+1675;15;Leg;Squat machine;Leg;1;1;184;6 à 8;8;1472;08-août;
+1676;15;Leg;Squat machine;Leg;1;1;184;6 à 8;8;1472;08-août;
+1677;15;Leg;Squat machine;Leg;1;1;184;6 à 8;8;1472;08-août;
+1678;15;Leg;Extension cuisses;Leg;0;0;107;6 à 8;8;856;08-août;
+1679;15;Leg;Extension cuisses;Leg;0;0;100;6 à 8;8;800;08-août;
+1680;15;Leg;Extension cuisses;Leg;0;0;93;6 à 8;8;744;08-août;
+1681;15;Leg;Extension cuisses;Leg;0;0;86;6 à 8;8;688;08-août;
+1682;15;Upper A;Chest press incliné;Pecs + épaules;2;2;92,5;6 à 8;7;647,5;09-août;
+1683;15;Upper A;Chest press incliné;Pecs + épaules;2;2;85;6 à 8;7;595;09-août;
+1684;15;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;7;560;09-août;
+1685;15;Upper A;Chest press incliné;Pecs + épaules;2;2;80;6 à 8;8;640;09-août;
+1686;15;Upper A;Tirage machine convergente;Dos;1 ou 2;1;95;8 à 10;10;950;09-août;
+1687;15;Upper A;Tirage machine convergente;Dos;1 ou 2;1;95;8 à 10;7;665;09-août;
+1688;15;Upper A;Tirage machine convergente;Dos;1 ou 2;1;90;8 à 10;7;630;09-août;
+1689;15;Upper A;Tirage machine convergente;Dos;1 ou 2;1;85;8 à 10;7;595;09-août;
+1690;15;Upper A;Chest press  ;Pecs;1;1;102,5;8 à 10;12;1230;09-août;
+1691;15;Upper A;Chest press  ;Pecs;1;1;100;8 à 10;9;900;09-août;
+1692;15;Upper A;Chest press  ;Pecs;1;1;90;8 à 10;8;720;09-août;
+1693;15;Upper A;Tirage poitrine prise large;Dos;1;5;86;10 à 12;11;946;09-août;
+1694;15;Upper A;Tirage poitrine prise large;Dos;1;1;83,6;10 à 12;10;836;09-août;
+1695;15;Upper A;Tirage poitrine prise large;Dos;1;1;81,3;10 à 12;9;731,7;09-août;
+1696;15;Upper A;Tirage poitrine prise large;Dos;1;1;75,6;10 à 12;10;756;09-août;
+1697;15;Upper A;Pec deck;Pecs   ;0 ou 1;0;55,1;10 à 12;12;661,2;09-août;
+1698;15;Upper A;Pec deck;Pecs   ;0 ou 1;0;55,1;10 à 12;10;551;09-août;
+1699;15;Upper A;Pec deck;Pecs   ;0 ou 1;0;51,1;10 à 12;9;459,9;09-août;
+1700;15;Upper A;Face pull;Dos;0 ou 1;0;82;12;15;1230;09-août;
+1701;15;Upper A;Face pull;Dos;0 ou 1;0;86;12;15;1290;09-août;
+1702;15;Upper A;Face pull;Dos;0 ou 1;0;91;12;15;1365;09-août;
+1703;15;Upper A;Curl poulie;Biceps;0 ou 1;0;25,5;10;7;178,5;09-août;
+1704;15;Upper A;Curl poulie;Biceps;0 ou 1;0;20,3;10;8;162,4;09-août;
+1705;15;Upper A;Curl poulie;Biceps;0 ou 1;0;18;10;9;162;09-août;
+1706;15;Upper A;Triceps maintien;Triceps;0 ou 1;0;68;10;12;816;09-août;
+1707;15;Upper A;Triceps maintien;Triceps;0 ou 1;0;73;10;12;876;09-août;
+1708;15;Upper A;Triceps maintien;Triceps;0 ou 1;0;73;10;9;657;09-août;
+1709;15;Upper B;Shoulder press;Epaules;1 ou 2;1;65;8 à 10;10;650;10-août;
+1710;15;Upper B;Shoulder press;Epaules;1 ou 2;1;62,5;8 à 10;8;500;10-août;
+1711;15;Upper B;Shoulder press;Epaules;1 ou 2;1;60;8 à 10;8;480;10-août;
+1712;15;Upper B;Shoulder press;Epaules;1 ou 2;1;55;8 à 10;7;385;10-août;
+1713;15;Upper B;Tractions ;Dos;0;0;0;AMRAP;18;0;10-août;
+1714;15;Upper B;Tractions ;Dos;0;0;0;AMRAP;11;0;10-août;
+1715;15;Upper B;Tractions ;Dos;0;0;0;AMRAP;8;0;10-août;
+1716;15;Upper B;Tractions ;Dos;0;0;0;AMRAP;7;0;10-août;
+1717;15;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;54;12 à 15;15;810;10-août;
+1718;15;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;54;12 à 15;10;540;10-août;
+1719;15;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;50;12 à 15;13;650;10-août;
+1720;15;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;45;12 à 15;11;495;10-août;
+1721;15;Upper B;Elévations latérales machine;Epaules;0 ou 1;0;41;12 à 15;13;533;10-août;
+1722;15;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;12;1116;10-août;
+1723;15;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;12;1116;10-août;
+1724;15;Upper B;Oiseau;Dos + épaules;0 ou 1;0;93;12 à 15;9;837;10-août;
+1725;15;Upper B;Oiseau;Dos + épaules;0 ou 1;0;86;12 à 15;10;860;10-août;
+1726;15;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;10-août;
+1727;15;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;10-août;
+1728;15;Upper B;Shrug poulie;Trapèzes;0;0;91;10;15;1365;10-août;
+1729;15;Upper B;Curl pupitre;Biceps;0;0;54;10;11;594;10-août;
+1730;15;Upper B;Curl pupitre;Biceps;0;0;57;10;9;513;10-août;
+1731;15;Upper B;Curl pupitre;Biceps;0;0;50;10;9;450;10-août;
+1732;15;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;26;0;10-août;
+1733;15;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;15;0;10-août;
+1734;15;Upper B;Dips;Pecs + épaules + triceps;0;0;0;AMRAP;11;0;10-août;
+1735;15;Upper B;Triceps maintien;Triceps;0 ou 1;0;64;10;10;640;10-août;
+1736;15;Upper B;Triceps maintien;Triceps;0 ou 1;0;59;10;10;590;10-août;
+1737;15;Upper B;Triceps maintien;Triceps;0 ou 1;0;54;10;10;540;10-août;
+1738;16;Push ;Chest press;Pecs + épaules;2;2;130;5 à 6;6;780;12-août;
+1739;16;Push ;Chest press;Pecs + épaules;2;2;125;5 à 6;6;750;12-août;
+1740;16;Push ;Chest press;Pecs + épaules;2;2;120;5 à 6;6;720;12-août;
+1741;16;Push ;Chest press;Pecs + épaules;2;2;115;5 à 6;6;690;12-août;
+1742;16;Push ;Shoulder press;Epaules;2;2;65;6 à 8;7;455;12-août;
+1743;16;Push ;Shoulder press;Epaules;2;2;62,5;6 à 8;6;375;12-août;
+1744;16;Push ;Shoulder press;Epaules;2;2;57,5;6 à 8;8;460;12-août;
+1745;16;Push ;Shoulder press;Epaules;2;2;55;6 à 8;7;385;12-août;
+1746;16;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;70;8 à 10;8;560;12-août;
+1747;16;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;65;8 à 10;8;520;12-août;
+1748;16;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;9;540;12-août;
+1749;16;Push ;Chest press incliné;Pecs + épaules;1 ou 2;1;60;8 à 10;8;480;12-août;
+1750;16;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;8;80;12-août;
+1751;16;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;10;6 à 8;7;70;12-août;
+1752;16;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;5;6 à 8;5;25;12-août;
+1753;16;Push ;Dips lestées;Pecs + épaules + triceps;1 ou 2;0;0;6 à 8;6;0;12-août;
+1754;16;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;12-août;
+1755;16;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;12-août;
+1756;16;Push ;Elévations latérales;Epaules;0 ou 1;0;9;12 à 15;15;135;12-août;
+1757;16;Push ;Elévations latérales;Epaules;0 ou 1;0;7,5;12 à 15;15;112,5;12-août;
+1758;16;Push ;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;12;768;12-août;
+1759;16;Push ;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;11;704;12-août;
+1760;16;Push ;Triceps maintien;Triceps;0 ou 1;0;64;10 à 12;9;576;12-août;
+1761;16;Push ;Triceps maintien;Triceps;0 ou 1;0;54;10 à 12;11;594;12-août;
+1762;16;Push ;Pec deck;Pecs + épaules;0 ou 1;0;45;12;7;315;12-août;
+1763;16;Push ;Pec deck;Pecs + épaules;0 ou 1;0;41;12;9;369;12-août;
+1764;16;Push ;Pec deck;Pecs + épaules;0 ou 1;0;36;12;11;396;12-août;
+1765;16;Push ;Pec deck;Pecs + épaules;0 ou 1;0;36;12;13;468;12-août;
+1766;16;Pull;Tractions pronation lestées;Dos;1;1;17,5;5 à 6;6;105;13-août;
+1767;16;Pull;Tractions pronation lestées;Dos;1;1;15;5 à 6;5;75;13-août;
+1768;16;Pull;Tractions pronation lestées;Dos;1;1;13,75;5 à 6;6;82,5;13-août;
+1769;16;Pull;Tractions pronation lestées;Dos;1;1;12,5;5 à 6;6;75;13-août;
+1770;16;Pull;Tractions pronation lestées;Dos;1;1;10;5 à 6;6;60;13-août;
+1771;16;Pull;Tirage machine convergente;Dos;1 ou 2;2;92,5;6 à 8;8;740;13-août;
+1772;16;Pull;Tirage machine convergente;Dos;1 ou 2;2;90;6 à 8;7;630;13-août;
+1773;16;Pull;Tirage machine convergente;Dos;1 ou 2;2;85;6 à 8;7;595;13-août;
+1774;16;Pull;Tirage machine convergente;Dos;1 ou 2;2;80;6 à 8;7;560;13-août;
+1775;16;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;10;25;13-août;
+1776;16;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;8;20;13-août;
+1777;16;Pull;Tractions suppination lestées;Dos;1;0;2,5;6 à 8;6;15;13-août;
+1778;16;Pull;Tirage poitrine prise serrée;Dos;1;1;77,6;10;10;776;13-août;
+1779;16;Pull;Tirage poitrine prise serrée;Dos;1;1;75,3;10;9;677,7;13-août;
+1780;16;Pull;Tirage poitrine prise serrée;Dos;1;1;70,6;10;9;635,4;13-août;
+1781;16;Pull;Tirage poitrine prise large;Dos;1;1;70,6;10 à 12;12;847,2;13-août;
+1782;16;Pull;Tirage poitrine prise large;Dos;1;1;73;10 à 12;9;657;13-août;
+1783;16;Pull;Tirage poitrine prise large;Dos;1;1;70,6;10 à 12;9;635,4;13-août;
+1784;16;Pull;Face pull;Dos;0 ou 1;0;91;15;15;1365;13-août;
+1785;16;Pull;Face pull;Dos;0 ou 1;0;86;15;12;1032;13-août;
+1786;16;Pull;Face pull;Dos;0 ou 1;0;82;15;13;1066;13-août;
+1787;16;Pull;Curl marteau;Biceps;1;1;59;8 à 10;8;472;13-août;
+1788;16;Pull;Curl marteau;Biceps;1;1;54;8 à 10;8;432;13-août;
+1789;16;Pull;Curl marteau;Biceps;1;1;50;8 à 10;10;500;13-août;
+1790;16;Pull;Curl marteau;Biceps;1;1;45;8 à 10;10;450;13-août;
+1791;;;;;;;;;;0;;
+1792;;;;;;;;;;0;;
+1793;;;;;;;;;;0;;
+1794;;;;;;;;;;0;;
+1795;;;;;;;;;;0;;
+1796;;;;;;;;;;0;;
+1797;;;;;;;;;;0;;
+1798;;;;;;;;;;0;;
+1799;;;;;;;;;;0;;
+1800;;;;;;;;;;0;;
+1801;;;;;;;;;;0;;
+1802;;;;;;;;;;0;;
+1803;;;;;;;;;;0;;
+1804;;;;;;;;;;0;;
+1805;;;;;;;;;;0;;
+1806;;;;;;;;;;0;;
+1807;;;;;;;;;;0;;
+1808;;;;;;;;;;0;;
+1809;;;;;;;;;;0;;
+1810;;;;;;;;;;0;;
+1811;;;;;;;;;;0;;
+1812;;;;;;;;;;0;;
+1813;;;;;;;;;;0;;
+1814;;;;;;;;;;0;;
+1815;;;;;;;;;;0;;
+1816;;;;;;;;;;0;;
+1817;;;;;;;;;;0;;
+1818;;;;;;;;;;0;;
+1819;;;;;;;;;;0;;
+1820;;;;;;;;;;0;;
+1821;;;;;;;;;;0;;
+1822;;;;;;;;;;0;;
+1823;;;;;;;;;;0;;
+1824;;;;;;;;;;0;;
+1825;;;;;;;;;;0;;
+1826;;;;;;;;;;0;;
+1827;;;;;;;;;;0;;
+1828;;;;;;;;;;0;;
+1829;;;;;;;;;;0;;
+1830;;;;;;;;;;0;;
+1831;;;;;;;;;;0;;
+1832;;;;;;;;;;0;;
+1833;;;;;;;;;;0;;
+1834;;;;;;;;;;0;;
+1835;;;;;;;;;;0;;
